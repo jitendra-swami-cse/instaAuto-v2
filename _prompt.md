@@ -499,3 +499,12 @@ other required details you can find out yourseleve by analyzing this script
   }
 ]
 ```
+
+Step 1 - Select all the desired li elements
+
+- document.querySelectorAll('div[aria-modal="true"][role="dialog"] article [role="presentation"] ul li[style*="transform: translateX("]')
+  Step 2 - filter out empty li element
+
+<!-- "https://instagram.famd15-2.fna.fbcdn.net/v/t51.82787-15/657874689_18574948642063555_9219777910347432375_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mjg5NTY3NzA2MTcwNTAyMjU2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNjM5LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=vpWIVk0VP2MQ7kNvwG0wXxA&_nc_oc=Adqzcj0b0MMPqlf-hAbjFI3ZlDdcXmRF-2URtDsZE42gedNd16yzmh9O535k1WGAbfI&_nc_zt=23&_nc_ht=instagram.famd15-2.fna&_nc_gid=h6KIvnxTVoPsFzwJnRJPZg&_nc_ss=7b7a8&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXJBH7ftPSUmQhPRT4U5cfsvD8-xHnDIukKyVr7UrtYKA&oe=6B108FB5" -->
+
+<!-- "https://instagram.famd15-2.fna.fbcdn.net/v/t51.82787-15/655219030_18222955906311754_5130165627267846649_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=Mjg5NTY3NzA2MTcwNTE5NDc5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=LobxQERRwjEQ7kNvwFJehs1&_nc_oc=Adpd1TpI_45DEAgyKpD5-STtBmk5whUcYIxt9LU968weo01NZdP6_3KkbCr6_wOwYZo&_nc_zt=23&_nc_ht=instagram.famd15-2.fna&_nc_gid=h6KIvnxTVoPsFzwJnRJPZg&_nc_ss=7b7a8&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXZADeV4ZmKkcKvkCSEfcSNHh1XxBUDy2Q6c3aU0lDsOw&oe=6B108AC4" -->

@@ -1,5 +1,6 @@
 const fs = require("fs-extra");
 const path = require("path");
+const Utils = require("../../utils/utils.js");
 
 // require("dotenv").config({
 //   path: require("path").join(__dirname, "../../.env"),
@@ -83,7 +84,7 @@ class ConfigManager {
     postMediaDetailsArr = postMediaDetailsArr.map((postToCheckStatus) => {
       postToCheckStatus.postDataExists = profile.posts.some((post) => {
         if (!post.imgIndex) return post.postCode === postToCheckStatus.postCode;
-        else post.postCode === postToCheckStatus.postCode && post.imgIndex === postToCheckStatus.imgIndex;
+        else return post.postCode === postToCheckStatus.postCode && post.imgIndex === postToCheckStatus.imgIndex;
       });
 
       if (!postToCheckStatus.postDataExists) return { ...postToCheckStatus, postNeedUpdate: true };
@@ -99,14 +100,22 @@ class ConfigManager {
     return postMediaDetailsArr;
   };
 
-  updatePostStatus = async (postToUpdate, mustUpdate) => {
+  updatePostStatus = async (postToUpdate) => {
     let foundPost;
-    foundPost = this.currentProfile?.posts?.find((post) => post.postCode === postToUpdate.postCode);
-    if (mustUpdate) {
-      if (foundPost) foundPost = { ...foundPost, ...postToUpdate };
-      else this.currentProfile.posts.push(postToUpdate);
-      return "postUpdatedSuccessfully";
-    } else if (!foundPost) return "needUpdate";
+    try {
+      if (postToUpdate.postDataExists) {
+        if (postToUpdate.isCarouselPost) {
+          foundPost = profile.posts.find((post) => post.postCode === postToCheckStatus.postCode && post.imgIndex === postToCheckStatus.imgIndex);
+        } else {
+          foundPost = profile.posts.find((post) => post.postCode === postToCheckStatus.postCode);
+          foundPost = { ...foundPost, ...postToUpdate, postLastScrapedAt: Utils.getDateTime() };
+        }
+      } else this.currentProfile.posts.push({ ...postToUpdate, postLastScrapedAt: Utils.getDateTime() });
+      return true;
+    } catch (error) {
+      console.log(error);
+      return false;
+    }
   };
   /* ────────────────────────────── Write data of current Profile or Post ────────────────────────────── */
   writeCurrenProfileStatus = async (username) => {

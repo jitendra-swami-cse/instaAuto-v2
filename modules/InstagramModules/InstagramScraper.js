@@ -101,14 +101,13 @@ class InstaScraper {
             if (postMediaDetails.postNeedUpdate) {
               console.log(`\t\tGoing to downoaded ${postMediaDetails.postCode} and ${postMediaDetails.imgIndex}`);
               postDetails = await this.downloadPostMedia(postMediaDetails, capture);
+              const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
+              if (isUpdated) await ConfigManager.writeCurrenProfileStatus();
             } else {
               console.log(`\t\t\t----Skiping to downoaded ${postMediaDetails.postCode} and ${postMediaDetails.imgIndex}`);
             }
 
             await Browser.EnhancedPage.waitForPageLoad();
-            // if postMediaDetailsArr[0].isCarouselPost or postDetails is empty than  pass carouselPostsDetailsArr
-            // const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
-            // if (isUpdated === "postUpdatedSuccessfully") await ConfigManager.writeCurrenProfileStatus();
           }
 
           const carouselNextBtnSelector = 'div[role="dialog"] article button[aria-label="Next"]';
@@ -137,22 +136,35 @@ class InstaScraper {
 
   postMediaDetailsExtraction = async () => {
     return await Browser.page.evaluate(() => {
-      const imgLinks = [...document.querySelectorAll('div[role="dialog"] article ._aagv img')]
-        .filter((i) => i.naturalWidth > 150 && i.naturalHeight > 150)
-        .sort((a, b) => b.naturalWidth * b.naturalHeight - a.naturalWidth * a.naturalHeight)
-        .map((el) => el.src);
-      const imgDetails = imgLinks.map((imgLink) => ({ postType: "image", postLink: imgLink }));
-      const videoLinks = [...document.querySelectorAll('div[role="dialog"] article video')].map((vidEl) => vidEl.src);
-      const vidsDetails = videoLinks.map((vidlink) => ({ postType: "video", postLink: vidlink }));
-      let postMediaDetails = [...imgDetails, ...vidsDetails];
-
-      const url = document.URL;
-      const postCode = url.split("/p/")[1]?.split("/")[0] || url.split("/reel/")[1]?.split("/")[0] || null;
-      const imgIndex = url.match(/[?&]img_index=(\d+)/)?.[1] || null;
+      const postCode = document.URL.split("/p/")[1]?.split("/")[0] || url.split("/reel/")[1]?.split("/")[0] || null;
 
       let isCarouselPost = !!document
         .querySelector('div[aria-modal="true"][role="dialog"] article')
         .querySelector('button[aria-label="Next"], button[aria-label="Go back"]');
+
+      let carouselEls, imgLinks, imgDetails;
+      if (isCarouselPost) {
+        carouselEls = [
+          ...document.querySelectorAll('div[aria-modal="true"][role="dialog"] article [role="presentation"] ul li[style*="transform: translateX("]'),
+        ]
+          .filter((el) => el.style.width !== "1px")
+          .map((el, i) => {
+            if (el.querySelector("img")) return { postCode, imgIndex: i + 1, postLink: el.querySelector("img").src, postType: "image" };
+            else return { postCode, imgIndex: i + 1, postLink: el.querySelector("video").src, postType: "video" };
+          });
+        return carouselEls;
+      }
+
+      imgLinks = [...document.querySelectorAll('div[role="dialog"] article ._aagv img')]
+        .filter((i) => i.naturalWidth > 150 && i.naturalHeight > 150)
+        .sort((a, b) => b.naturalWidth * b.naturalHeight - a.naturalWidth * a.naturalHeight)
+        .map((el) => el.src);
+      imgDetails = imgLinks.map((imgLink) => ({ postType: "image", postLink: imgLink }));
+      const videoLinks = [...document.querySelectorAll('div[role="dialog"] article video')].map((vidEl) => vidEl.src);
+      const vidsDetails = videoLinks.map((vidlink) => ({ postType: "video", postLink: vidlink }));
+      let postMediaDetails = [...imgDetails, ...vidsDetails];
+
+      const imgIndex = document.URL.match(/[?&]img_index=(\d+)/)?.[1] || null;
 
       postMediaDetails = postMediaDetails.map((obj) => ({ postCode, imgIndex, isCarouselPost, ...obj }));
       return postMediaDetails;
