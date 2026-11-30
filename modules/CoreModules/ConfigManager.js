@@ -93,8 +93,11 @@ class ConfigManager {
         //  lastScapedAt-currentDateTime > maxTimeLimitToRescrape...etc
 
         if (postToCheckStatus.imgIndex)
-          console.log(`Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in ${this.currentProfile.username}.json.`);
-        else console.log(`Post ${postToCheckStatus.postCode} exists in ${this.currentProfile.username}.json.`);
+          // console.log(`Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in ${this.currentProfile.username}.json.`);
+          console.log(
+            `Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in data-> ${this.currentProfile.username}.json.`,
+          );
+        else console.log(`Post ${postToCheckStatus.postCode} exists in data-> ${this.currentProfile.username}.json.`);
         console.log(`\x1b[38;5;166mNo need to scrape this post again.\x1b[0m`);
         return { ...postToCheckStatus, postNeedUpdate: false };
       }

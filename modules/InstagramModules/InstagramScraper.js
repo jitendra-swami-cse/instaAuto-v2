@@ -103,7 +103,8 @@ class InstaScraper {
               const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
               if (isUpdated) await ConfigManager.writeCurrenProfileStatus();
             } else {
-              console.log(`Skiping Already downloaded - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
+              // console.log(`Skiping Already downloaded - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
+              console.log(`Skiping Already downloaded - ${Browser.page.url()}`);
             }
 
             await Browser.EnhancedPage.waitForPageLoad();
