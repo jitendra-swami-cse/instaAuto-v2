@@ -5,7 +5,6 @@ const ConfigManager = require("../CoreModules/ConfigManager.js");
 const Logger = require("../CoreModules/Logger.js");
 const Instagram = require("./Instagram.js");
 const utils = require("../../utils/utils.js");
-const { error } = require("console");
 
 class InstaScraper {
   constructor() {
@@ -96,7 +95,7 @@ class InstaScraper {
           let postMediaDetailsArr = await this.postMediaDetailsExtraction();
 
           postMediaDetailsArr = await ConfigManager.checkPostStatus(postMediaDetailsArr);
-          // const shouldUpdate = await ConfigManager.updatePostStatus(postMediaDetailsArr[0]);
+
           for (const postMediaDetails of postMediaDetailsArr) {
             if (postMediaDetails.postNeedUpdate) {
               console.log(`Starting download - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
@@ -104,7 +103,7 @@ class InstaScraper {
               const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
               if (isUpdated) await ConfigManager.writeCurrenProfileStatus();
             } else {
-              console.log(`\t\t\t----Skiping to downoaded ${postMediaDetails.postCode} and ${postMediaDetails.imgIndex}`);
+              console.log(`Skiping Already downloaded - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
             }
 
             await Browser.EnhancedPage.waitForPageLoad();
@@ -175,7 +174,7 @@ class InstaScraper {
   scrapePostMetaData = async (postMediaDetails) => {
     try {
       const postDescription = await Browser.page.evaluate(() => document.querySelectorAll("ul h1").textContent);
-      const numberOfLikes = await Browser.page.evaluate(() => document.querySelector('[href*="/liked_by/"]').textContent.split(" ")[0] * 1);
+      const numberOfLikes = await Browser.page.evaluate(() => document.querySelector('[href*="/liked_by/"]')?.textContent?.split(" ")[0] * 1);
       const comments = await Browser.page.evaluate(() => {
         /*   let arr = [];
         document.querySelectorAll("ul").forEach((el) => el.textContent.includes("Reply") && arr.push(el));
@@ -201,9 +200,6 @@ class InstaScraper {
         postDetails,
         { spaces: 2 },
       );
-      // -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--
-
-      // -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=--
 
       return postDetails;
     } catch (error) {
