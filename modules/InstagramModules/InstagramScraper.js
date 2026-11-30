@@ -99,7 +99,7 @@ class InstaScraper {
           // const shouldUpdate = await ConfigManager.updatePostStatus(postMediaDetailsArr[0]);
           for (const postMediaDetails of postMediaDetailsArr) {
             if (postMediaDetails.postNeedUpdate) {
-              console.log(`\t\tGoing to downoaded ${postMediaDetails.postCode} and ${postMediaDetails.imgIndex}`);
+              console.log(`Starting download - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
               postDetails = await this.downloadPostMedia(postMediaDetails, capture);
               const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
               if (isUpdated) await ConfigManager.writeCurrenProfileStatus();

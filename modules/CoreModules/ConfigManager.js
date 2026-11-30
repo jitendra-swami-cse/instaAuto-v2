@@ -92,7 +92,9 @@ class ConfigManager {
         // -=-=-=- postStatus.postExists = true means post exists then perform other validation checks like -
         //  lastScapedAt-currentDateTime > maxTimeLimitToRescrape...etc
 
-        console.log(`Post ${postToCheckStatus.postCode} exists in ${this.currentProfile.username}.json.`);
+        if (postToCheckStatus.imgIndex)
+          console.log(`Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in ${this.currentProfile.username}.json.`);
+        else console.log(`Post ${postToCheckStatus.postCode} exists in ${this.currentProfile.username}.json.`);
         console.log(`\x1b[38;5;166mNo need to scrape this post again.\x1b[0m`);
         return { ...postToCheckStatus, postNeedUpdate: false };
       }
