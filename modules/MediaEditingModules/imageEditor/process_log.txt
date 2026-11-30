@@ -1,15 +1,11 @@
-1.  data\instaResourcesData\jitendra_goswami132\media\CgvgvLPL8G5_0.jpg
-2.  data\instaResourcesData\jitendra_goswami132\media\CgvgvLPL8G5_0.jpg
-3.  data\instaResourcesData\jitendra_goswami132\media\CgvgvLPL8G5_1.jpg
-4.  data\instaResourcesData\jitendra_goswami132\media\CgvgvLPL8G5_2.jpg
-5.  data\instaResourcesData\jitendra_goswami132\media\CgBN1EXFDkl.jpg
-6.  data\instaResourcesData\jitendra_goswami132\media\CboYWdMrYit.jpg
-7.  data\instaResourcesData\jitendra_goswami132\media\CXlj_u4F2QH.jpg
-8.  data\instaResourcesData\jitendra_goswami132\media\CWDXm0fvnlV.jpg
-9.  data\instaResourcesData\jitendra_goswami132\media\CV9de-6Fudj.jpg
-10.  data\instaResourcesData\jitendra_goswami132\media\CVkrbKTvQwv.jpg
-11.  data\instaResourcesData\jitendra_goswami132\media\CVVAEbAhGHp_0.webp
-12.  data\instaResourcesData\jitendra_goswami132\media\CVVAEbAhGHp_1.webp
-13.  data\instaResourcesData\jitendra_goswami132\media\CKCQwgLhY63_0.jpg
-14.  data\instaResourcesData\jitendra_goswami132\media\CKCQwgLhY63_1.jpg
-15.  data\instaResourcesData\jitendra_goswami132\media\CHskJYnBvpy.jpg
+1.  /mnt/data/media_test/images/test.jpg
+2.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+3.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+4.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+5.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+6.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+7.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+8.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+9.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+10.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+11.  D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
