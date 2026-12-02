@@ -1,0 +1,908 @@
+======= Browser Automation Started (New Architecture) =======
+-=-=-=-=-=-= This Log Created on 02-12-26 09-26-24 =-=-=-=-=-=-
+Scraping posts from: Jitendra_goswami132
+Initializing browser for profile target: 2
+Browser initialized successfully for profile: undefined
+Navigating to profile: https://www.instagram.com/Jitendra_goswami132/
+Page.navigateTo(https://www.instagram.com/Jitendra_goswami132/) called.
+Completed Navigation to chrome://new-tab-page/
+Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+selectorString: a[href*="/p/"], a[href*="/reel/"]
+selectorString: div[role="dialog"] article
+selectorString: [aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+Scraping posts from: Jitendra_goswami132
+Initializing browser for profile target: 2
+Browser initialized successfully for profile: undefined
+Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+selectorString: a[href*="/p/"], a[href*="/reel/"]
+selectorString: div[role="dialog"] article
+selectorString: [aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: [aria-label="Next"]
+selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 11:32:47 am] [INFO] Testing original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 11:32:47 am] [INFO] Related metadata: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.json
+[02/12/2026, 11:32:47 am] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 11:32:48 am] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tnjccde7sr4vn2jqdh6vc3.
+[02/12/2026, 11:32:48 am] [SUCCESS] Caption test passed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 11:32:48 am] [INFO] Testing original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 11:32:48 am] [INFO] Related metadata: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.json
+[02/12/2026, 11:32:48 am] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 11:32:49 am] [ERROR] Caption test failed for "data/Jitendra_goswami132/videos/jitendra_goswami132-CgBN1EXFDkl.webm".
+Error: Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m8thcvf6e7sv334czhm20y2v` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Used 4003, Requested 4627. Please try again in 13.971428571s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing
+    at GroqCaptionGenerator._request (D:\Jitu\Ideas and projects\instaAuto-v2\modules\CaptionGenerationModules\GroqCaptionGenerator.js:106:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GroqCaptionGenerator._generateVisionResponse (D:\Jitu\Ideas and projects\instaAuto-v2\modules\CaptionGenerationModules\GroqCaptionGenerator.js:357:31)
+    at async GroqCaptionGenerator.generateCaptionSuggestions (D:\Jitu\Ideas and projects\instaAuto-v2\modules\CaptionGenerationModules\GroqCaptionGenerator.js:465:24)
+    at async testMedia (D:\Jitu\Ideas and projects\instaAuto-v2\GroqCaptionGeneratorTest.js:45:18)
+    at async main (D:\Jitu\Ideas and projects\instaAuto-v2\GroqCaptionGeneratorTest.js:94:7)
+[02/12/2026, 12:37:18 pm] [INFO] Testing original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 12:37:18 pm] [INFO] Related metadata: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.json
+[02/12/2026, 12:37:18 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 12:37:20 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8ts8h4kek6b4gadbtcadbjq.
+[02/12/2026, 12:37:20 pm] [SUCCESS] Caption test passed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 12:37:20 pm] [INFO] Testing original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 12:37:20 pm] [INFO] Related metadata: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.json
+[02/12/2026, 12:37:20 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 12:37:33 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 22.6 seconds (attempt 1 of 2).
+[02/12/2026, 12:37:58 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8ts9nqqerwse31855tpj741.
+[02/12/2026, 12:37:58 pm] [SUCCESS] Caption test passed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 12:40:07 pm] [INFO] Starting Instagram automation application.
+[02/12/2026, 12:40:14 pm] [INFO] Starting media editing worker. Data directory: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:40:14 pm] [INFO] Media editing scan interval: 60000 ms
+[02/12/2026, 12:40:15 pm] [INFO] Background caption generation is disabled.
+[02/12/2026, 12:40:18 pm] [INFO] Starting Instagram profile scraping: Jitendra_goswami132
+[02/12/2026, 12:40:18 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:40:22 pm] [INFO] Scraping posts from: Jitendra_goswami132
+[02/12/2026, 12:40:22 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 12:40:25 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 12:40:25 pm] [INFO] Navigating to profile: https://www.instagram.com/Jitendra_goswami132/
+[02/12/2026, 12:40:25 pm] [INFO] Page.navigateTo(https://www.instagram.com/Jitendra_goswami132/) called.
+[02/12/2026, 12:40:32 pm] [INFO] Completed Navigation to chrome://new-tab-page/
+[02/12/2026, 12:40:32 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 12:40:33 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 12:40:33 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 12:40:34 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp (80.7 KB)
+[02/12/2026, 12:40:35 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:40:37 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg (46.7 KB)
+[02/12/2026, 12:40:37 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg (62.7 KB)
+[02/12/2026, 12:40:38 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:40:39 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg (48.8 KB)
+[02/12/2026, 12:40:40 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:40:42 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:40:55 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm (3.51 MB)
+[02/12/2026, 12:40:55 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:40:57 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:40:59 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg (54.7 KB)
+[02/12/2026, 12:41:00 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:02 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg (67.5 KB)
+[02/12/2026, 12:41:02 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:04 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg (46.6 KB)
+[02/12/2026, 12:41:04 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:14 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:41:20 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm (5.84 MB)
+[02/12/2026, 12:41:20 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:22 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:23 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg (55.0 KB)
+[02/12/2026, 12:41:24 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:30 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm (1.49 MB)
+[02/12/2026, 12:41:31 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:41:32 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp (36.2 KB)
+[02/12/2026, 12:41:32 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp (32.2 KB)
+[02/12/2026, 12:41:33 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:42:41 pm] [WARNING] Instagram scraping returned no profile result: Jitendra_goswami132
+[02/12/2026, 12:42:41 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:42:41 pm] [INFO] Main scraping task has finished. Enabled background workers will continue running.
+[02/12/2026, 12:43:41 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:44:41 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:44:55 pm] [WARNING] Received SIGINT. Stopping background workers.
+[02/12/2026, 12:44:55 pm] [INFO] Media editing worker stopped.
+[02/12/2026, 12:44:55 pm] [INFO] Caption-generation worker stopped.
+[02/12/2026, 12:45:44 pm] [INFO] Starting Instagram automation application.
+[02/12/2026, 12:45:45 pm] [INFO] Starting media editing worker. Data directory: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:45:45 pm] [INFO] Media editing scan interval: 60000 ms
+[02/12/2026, 12:45:45 pm] [INFO] Background caption generation is disabled.
+[02/12/2026, 12:45:45 pm] [INFO] Starting Instagram profile scraping: Jitendra_goswami132
+[02/12/2026, 12:45:45 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:45:45 pm] [INFO] Scraping posts from: Jitendra_goswami132
+[02/12/2026, 12:45:45 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 12:45:46 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 12:45:46 pm] [INFO] Navigating to profile: https://www.instagram.com/Jitendra_goswami132/
+[02/12/2026, 12:45:46 pm] [INFO] Page.navigateTo(https://www.instagram.com/Jitendra_goswami132/) called.
+[02/12/2026, 12:45:52 pm] [INFO] Completed Navigation to https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 12:45:52 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 12:45:52 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 12:45:52 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 12:45:53 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:45:55 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:45:58 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:45:59 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:01 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:04 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:06 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:07 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:10 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:12 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:14 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:17 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:18 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:46:21 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:46:24 pm] [WARNING] Instagram scraping returned no profile result: Jitendra_goswami132
+[02/12/2026, 12:46:24 pm] [INFO] Main scraping task has finished. Enabled background workers will continue running.
+[02/12/2026, 12:46:45 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:47:45 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:48:45 pm] [WARNING] Data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 12:49:44 pm] [WARNING] Received SIGINT. Stopping background workers.
+[02/12/2026, 12:49:44 pm] [INFO] Media editing worker stopped.
+[02/12/2026, 12:49:44 pm] [INFO] Caption-generation worker stopped.
+[02/12/2026, 12:50:09 pm] [INFO] Starting Instagram automation application.
+[02/12/2026, 12:50:15 pm] [INFO] Starting media editing worker. Data directory: D:\Jitu\Ideas and projects\instaAuto-v2\data
+[02/12/2026, 12:50:15 pm] [INFO] Media editing scan interval: 60000 ms
+[02/12/2026, 12:50:15 pm] [INFO] Background caption generation is disabled.
+[02/12/2026, 12:50:15 pm] [INFO] Starting Instagram profile scraping: Jitendra_goswami132
+[02/12/2026, 12:50:15 pm] [INFO] Scraping posts from: Jitendra_goswami132
+[02/12/2026, 12:50:15 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 12:50:15 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 12:50:15 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 12:50:15 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 12:50:16 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 12:50:16 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 12:50:17 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:19 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:50:21 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:50:23 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:25 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:27 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:29 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:31 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:33 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:35 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:37 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:39 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:41 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 12:50:43 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 12:51:02 pm] [WARNING] Instagram scraping returned no profile result: Jitendra_goswami132
+[02/12/2026, 12:51:02 pm] [INFO] Main scraping task has finished. Enabled background workers will continue running.
+[02/12/2026, 12:51:15 pm] [INFO] 15 stable media file(s) ready for editing.
+[02/12/2026, 12:51:15 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 12:51:16 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 12:51:16 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.json
+[02/12/2026, 12:51:16 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:16 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 12:51:16 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 12:51:18 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 12:51:18 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.json
+[02/12/2026, 12:51:18 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:18 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 12:51:18 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 12:51:20 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 12:51:20 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.json
+[02/12/2026, 12:51:20 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:20 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 12:51:20 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 12:51:21 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 12:51:21 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.json
+[02/12/2026, 12:51:21 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:21 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 12:51:21 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 12:51:22 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 12:51:22 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.json
+[02/12/2026, 12:51:22 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:22 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 12:51:22 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 12:51:24 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 12:51:24 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.json
+[02/12/2026, 12:51:24 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:24 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 12:51:24 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 12:51:24 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:24 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 12:51:24 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 12:51:25 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 12:51:25 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.json
+[02/12/2026, 12:51:25 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:25 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 12:51:25 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 12:51:26 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 12:51:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.json
+[02/12/2026, 12:51:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 12:51:26 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 12:51:26 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 12:51:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.json
+[02/12/2026, 12:51:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 12:51:26 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 12:51:27 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 12:51:27 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.json
+[02/12/2026, 12:51:27 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:27 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 12:51:27 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CgBN1EXFDkl.mp4
+[02/12/2026, 12:51:27 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:27 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 12:51:27 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 12:51:37 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CgvdfOZlGdo.mp4
+[02/12/2026, 12:51:37 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.json
+[02/12/2026, 12:51:37 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:37 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 12:51:37 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 12:51:48 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CV9guxmlx8l.mp4
+[02/12/2026, 12:51:48 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.json
+[02/12/2026, 12:51:48 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:48 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 12:51:48 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 12:51:52 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CVkqUXhlLpC.mp4
+[02/12/2026, 12:51:52 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.json
+[02/12/2026, 12:51:52 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 12:51:52 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 01:59:53 pm] [WARNING] Received SIGINT. Stopping background workers.
+[02/12/2026, 01:59:53 pm] [INFO] Media editing worker stopped.
+[02/12/2026, 01:59:53 pm] [INFO] Caption-generation worker stopped.
+[02/12/2026, 02:05:36 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[02/12/2026, 02:05:36 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[02/12/2026, 02:05:36 pm] [INFO] Background worker timers are not started by this entry point.
+[02/12/2026, 02:05:36 pm] [INFO] ============================================================
+[02/12/2026, 02:05:36 pm] [INFO] PHASE 1/3: SCRAPING
+[02/12/2026, 02:06:19 pm] [INFO] Target Instagram profile: Jitendra_goswami132
+[02/12/2026, 02:06:36 pm] [INFO] PHASE 1/3: SCRAPING — starting profile: Jitendra_goswami132
+[02/12/2026, 02:06:36 pm] [INFO] Maximum posts requested: 9007199254740991
+[02/12/2026, 02:06:36 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 02:06:39 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 02:06:39 pm] [INFO] Navigating to profile: https://www.instagram.com/Jitendra_goswami132/
+[02/12/2026, 02:06:39 pm] [INFO] Page.navigateTo(https://www.instagram.com/Jitendra_goswami132/) called.
+[02/12/2026, 02:06:46 pm] [INFO] Completed Navigation to chrome://new-tab-page/
+[02/12/2026, 02:06:46 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 02:06:46 pm] [INFO] Profile reports 14 post(s); scraping up to 14.
+[02/12/2026, 02:06:46 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 02:06:46 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 02:06:46 pm] [INFO] [SCRAPE post 1/14 | view 1] Processing: https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:06:46 pm] [INFO] [SCRAPE 1] SKIP — already downloaded: image CwB-tVwREKJ
+[02/12/2026, 02:06:46 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:06:47 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:06:49 pm] [INFO] [SCRAPE post 2/14 | view 2] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:06:49 pm] [INFO] [SCRAPE 2] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:06:49 pm] [INFO] [SCRAPE 2] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:06:49 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:06:49 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:06:51 pm] [INFO] [SCRAPE post 2/14 | view 3] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:06:51 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:06:51 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:06:51 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:06:51 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:06:51 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:06:53 pm] [INFO] [SCRAPE post 2/14 | view 4] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:06:53 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:06:53 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:06:53 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:06:53 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:06:54 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:06:55 pm] [INFO] [SCRAPE post 3/14 | view 5] Processing: https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:06:55 pm] [INFO] [SCRAPE 5] SKIP — already downloaded: video CgvdfOZlGdo
+[02/12/2026, 02:06:55 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:06:56 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:06:58 pm] [INFO] [SCRAPE post 4/14 | view 6] Processing: https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:06:58 pm] [INFO] [SCRAPE 6] SKIP — already downloaded: video CgBN1EXFDkl
+[02/12/2026, 02:06:58 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:06:58 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:00 pm] [INFO] [SCRAPE post 5/14 | view 7] Processing: https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:07:00 pm] [INFO] [SCRAPE 7] SKIP — already downloaded: image CboYWdMrYit
+[02/12/2026, 02:07:00 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:07:00 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:02 pm] [INFO] [SCRAPE post 6/14 | view 8] Processing: https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:07:02 pm] [INFO] [SCRAPE 8] SKIP — already downloaded: image CXlj_u4F2QH
+[02/12/2026, 02:07:02 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:07:03 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:04 pm] [INFO] [SCRAPE post 7/14 | view 9] Processing: https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:07:04 pm] [INFO] [SCRAPE 9] SKIP — already downloaded: image CWDXm0fvnlV
+[02/12/2026, 02:07:04 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:07:05 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:06 pm] [INFO] [SCRAPE post 8/14 | view 10] Processing: https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:07:06 pm] [INFO] [SCRAPE 10] SKIP — already downloaded: video CV9guxmlx8l
+[02/12/2026, 02:07:06 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:07:07 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:09 pm] [INFO] [SCRAPE post 9/14 | view 11] Processing: https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:07:09 pm] [INFO] [SCRAPE 11] SKIP — already downloaded: image CV9de-6Fudj
+[02/12/2026, 02:07:09 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:07:09 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:11 pm] [INFO] [SCRAPE post 10/14 | view 12] Processing: https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:07:11 pm] [INFO] [SCRAPE 12] SKIP — already downloaded: image CVkrbKTvQwv
+[02/12/2026, 02:07:11 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:07:11 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:13 pm] [INFO] [SCRAPE post 11/14 | view 13] Processing: https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:07:13 pm] [INFO] [SCRAPE 13] SKIP — already downloaded: video CVkqUXhlLpC
+[02/12/2026, 02:07:13 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:07:13 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:15 pm] [INFO] [SCRAPE post 12/14 | view 14] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:07:15 pm] [INFO] [SCRAPE 14] SKIP — already downloaded: image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:07:15 pm] [INFO] [SCRAPE 14] SKIP — already downloaded: image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:07:15 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:07:15 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:07:17 pm] [INFO] [SCRAPE post 12/14 | view 15] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:07:17 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:07:17 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:07:17 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:07:17 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:19 pm] [INFO] [SCRAPE post 13/14 | view 16] Processing: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:07:19 pm] [INFO] [SCRAPE 16] DOWNLOAD START — image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:07:19 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg (109.3 KB)
+[02/12/2026, 02:07:41 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[02/12/2026, 02:07:41 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[02/12/2026, 02:07:41 pm] [INFO] Background worker timers are not started by this entry point.
+[02/12/2026, 02:07:41 pm] [INFO] ============================================================
+[02/12/2026, 02:07:41 pm] [INFO] PHASE 1/3: SCRAPING
+[02/12/2026, 02:07:47 pm] [INFO] Target Instagram profile: Jitendra_goswami132
+[02/12/2026, 02:07:49 pm] [INFO] PHASE 1/3: SCRAPING — starting profile: Jitendra_goswami132
+[02/12/2026, 02:07:49 pm] [INFO] Maximum posts requested: 9007199254740991
+[02/12/2026, 02:07:49 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 02:07:49 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 02:07:49 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 02:07:49 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 02:07:49 pm] [INFO] Profile reports 14 post(s); scraping up to 14.
+[02/12/2026, 02:07:49 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 02:07:50 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 02:07:50 pm] [INFO] [SCRAPE post 1/14 | view 1] Processing: https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:07:50 pm] [INFO] [SCRAPE 1] DOWNLOAD START — image CwB-tVwREKJ
+[02/12/2026, 02:07:50 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp (80.7 KB)
+[02/12/2026, 02:07:53 pm] [SUCCESS] [SCRAPE 1] DOWNLOAD SUCCESS — image CwB-tVwREKJ
+[02/12/2026, 02:07:53 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:07:53 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:07:54 pm] [INFO] [SCRAPE post 2/14 | view 2] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:07:54 pm] [INFO] [SCRAPE 2] DOWNLOAD START — image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:07:56 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg (46.7 KB)
+[02/12/2026, 02:08:01 pm] [SUCCESS] [SCRAPE 2] DOWNLOAD SUCCESS — image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:08:01 pm] [INFO] [SCRAPE 2] DOWNLOAD START — image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:08:01 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg (62.7 KB)
+[02/12/2026, 02:08:01 pm] [SUCCESS] [SCRAPE 2] DOWNLOAD SUCCESS — image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:08:01 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:08:02 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:08:03 pm] [INFO] [SCRAPE post 2/14 | view 3] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:08:03 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:08:03 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:08:03 pm] [INFO] [SCRAPE 3] DOWNLOAD START — image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:08:03 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg (48.8 KB)
+[02/12/2026, 02:08:03 pm] [SUCCESS] [SCRAPE 3] DOWNLOAD SUCCESS — image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:08:03 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:08:03 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:08:05 pm] [INFO] [SCRAPE post 2/14 | view 4] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:08:05 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:08:05 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:08:05 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:08:05 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:08:05 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:08:07 pm] [INFO] [SCRAPE post 3/14 | view 5] Processing: https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:08:07 pm] [INFO] [SCRAPE 5] DOWNLOAD START — video CgvdfOZlGdo
+[02/12/2026, 02:08:18 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm (3.46 MB)
+[02/12/2026, 02:08:18 pm] [SUCCESS] [SCRAPE 5] DOWNLOAD SUCCESS — video CgvdfOZlGdo
+[02/12/2026, 02:08:18 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:08:18 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:08:19 pm] [INFO] [SCRAPE post 4/14 | view 6] Processing: https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:08:19 pm] [INFO] [SCRAPE 6] DOWNLOAD START — video CgBN1EXFDkl
+[02/12/2026, 02:09:03 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm (9.80 MB)
+[02/12/2026, 02:09:03 pm] [SUCCESS] [SCRAPE 6] DOWNLOAD SUCCESS — video CgBN1EXFDkl
+[02/12/2026, 02:09:03 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:09:04 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:06 pm] [INFO] [SCRAPE post 5/14 | view 7] Processing: https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:09:06 pm] [INFO] [SCRAPE 7] DOWNLOAD START — image CboYWdMrYit
+[02/12/2026, 02:09:06 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg (54.7 KB)
+[02/12/2026, 02:09:06 pm] [SUCCESS] [SCRAPE 7] DOWNLOAD SUCCESS — image CboYWdMrYit
+[02/12/2026, 02:09:06 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:09:07 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:08 pm] [INFO] [SCRAPE post 6/14 | view 8] Processing: https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:09:08 pm] [INFO] [SCRAPE 8] DOWNLOAD START — image CXlj_u4F2QH
+[02/12/2026, 02:09:09 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg (67.5 KB)
+[02/12/2026, 02:09:09 pm] [SUCCESS] [SCRAPE 8] DOWNLOAD SUCCESS — image CXlj_u4F2QH
+[02/12/2026, 02:09:09 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:09:10 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:11 pm] [INFO] [SCRAPE post 7/14 | view 9] Processing: https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:09:11 pm] [INFO] [SCRAPE 9] DOWNLOAD START — image CWDXm0fvnlV
+[02/12/2026, 02:09:12 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg (46.6 KB)
+[02/12/2026, 02:09:12 pm] [SUCCESS] [SCRAPE 9] DOWNLOAD SUCCESS — image CWDXm0fvnlV
+[02/12/2026, 02:09:12 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:09:13 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:14 pm] [INFO] [SCRAPE post 8/14 | view 10] Processing: https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:09:14 pm] [INFO] [SCRAPE 10] DOWNLOAD START — video CV9guxmlx8l
+[02/12/2026, 02:09:29 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm (5.78 MB)
+[02/12/2026, 02:09:29 pm] [SUCCESS] [SCRAPE 10] DOWNLOAD SUCCESS — video CV9guxmlx8l
+[02/12/2026, 02:09:29 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:09:29 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:30 pm] [INFO] [SCRAPE post 9/14 | view 11] Processing: https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:09:30 pm] [INFO] [SCRAPE 11] DOWNLOAD START — image CV9de-6Fudj
+[02/12/2026, 02:09:31 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg (166.9 KB)
+[02/12/2026, 02:09:31 pm] [SUCCESS] [SCRAPE 11] DOWNLOAD SUCCESS — image CV9de-6Fudj
+[02/12/2026, 02:09:31 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:09:31 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:33 pm] [INFO] [SCRAPE post 10/14 | view 12] Processing: https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:09:33 pm] [INFO] [SCRAPE 12] DOWNLOAD START — image CVkrbKTvQwv
+[02/12/2026, 02:09:34 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg (55.0 KB)
+[02/12/2026, 02:09:34 pm] [SUCCESS] [SCRAPE 12] DOWNLOAD SUCCESS — image CVkrbKTvQwv
+[02/12/2026, 02:09:34 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:09:34 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:36 pm] [INFO] [SCRAPE post 11/14 | view 13] Processing: https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:09:36 pm] [INFO] [SCRAPE 13] DOWNLOAD START — video CVkqUXhlLpC
+[02/12/2026, 02:09:41 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm (1.46 MB)
+[02/12/2026, 02:09:41 pm] [SUCCESS] [SCRAPE 13] DOWNLOAD SUCCESS — video CVkqUXhlLpC
+[02/12/2026, 02:09:41 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:09:41 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:43 pm] [INFO] [SCRAPE post 12/14 | view 14] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:09:43 pm] [INFO] [SCRAPE 14] DOWNLOAD START — image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:09:44 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp (36.2 KB)
+[02/12/2026, 02:09:44 pm] [SUCCESS] [SCRAPE 14] DOWNLOAD SUCCESS — image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:09:44 pm] [INFO] [SCRAPE 14] DOWNLOAD START — image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:09:44 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp (32.2 KB)
+[02/12/2026, 02:09:44 pm] [SUCCESS] [SCRAPE 14] DOWNLOAD SUCCESS — image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:09:44 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:09:44 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:09:46 pm] [INFO] [SCRAPE post 12/14 | view 15] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:09:46 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:09:46 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:09:46 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:09:47 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:09:49 pm] [INFO] [SCRAPE post 13/14 | view 16] Processing: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:09:49 pm] [INFO] [SCRAPE 16] DOWNLOAD START — image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:10:19 pm] [INFO] Response missing for https://instagram.fdel25-4.fna.fbcdn.net/v/t51.82787-15/657233275_18349236055212403_7662319214510482999_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MjQ4NjYyMzY0MzM1MTEwNTAzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=xdJX2HSFvfMQ7kNvwE4HNiM&_nc_oc=Adr7qZ0dBcLXB3626bCVXMwx9lEiI7Q-3yLROPhEWdzYJ5Hnh1FgZRwb4H26_4vmLNQ&_nc_zt=23&_nc_ht=instagram.fdel25-4.fna&_nc_gid=avvUPXizoxSs8jED8gtj7A&_nc_ss=7b7a8&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXQPopBqvCA5MfACm2kw2n3AdcgRM_VrozjU9B0nRIFPw&oe=6B159102
+[02/12/2026, 02:10:19 pm] [ERROR] [SCRAPE 16] DOWNLOAD FAILED — URL: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2 | Media: image CKCQwgLhY63 (slide 1). Continuing with the next media/post.
+Error: Downloader returned no post details for image CKCQwgLhY63 (slide 1).
+    at InstaScraper.scrapeProfile (D:\Jitu\Ideas and projects\instaAuto-v2\modules\InstagramModules\InstagramScraper.js:127:23)
+    at async runPhase (D:\Jitu\Ideas and projects\instaAuto-v2\index.js:14:12)
+    at async main (D:\Jitu\Ideas and projects\instaAuto-v2\index.js:35:25)
+[02/12/2026, 02:10:19 pm] [INFO] [SCRAPE 16] DOWNLOAD START — image CKCQwgLhY63 (slide 2)
+[02/12/2026, 02:10:19 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg (33.8 KB)
+[02/12/2026, 02:10:19 pm] [SUCCESS] [SCRAPE 16] DOWNLOAD SUCCESS — image CKCQwgLhY63 (slide 2)
+[02/12/2026, 02:10:19 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:10:20 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:10:22 pm] [INFO] [SCRAPE post 13/14 | view 17] Processing: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:10:22 pm] [INFO] [SCRAPE 17] DOWNLOAD START — image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:10:52 pm] [INFO] Response missing for https://instagram.fdel25-4.fna.fbcdn.net/v/t51.82787-15/657233275_18349236055212403_7662319214510482999_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MjQ4NjYyMzY0MzM1MTEwNTAzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=xdJX2HSFvfMQ7kNvwE4HNiM&_nc_oc=Adr7qZ0dBcLXB3626bCVXMwx9lEiI7Q-3yLROPhEWdzYJ5Hnh1FgZRwb4H26_4vmLNQ&_nc_zt=23&_nc_ht=instagram.fdel25-4.fna&_nc_gid=avvUPXizoxSs8jED8gtj7A&_nc_ss=7b7a8&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXQPopBqvCA5MfACm2kw2n3AdcgRM_VrozjU9B0nRIFPw&oe=6B159102&_t=1796200789093
+[02/12/2026, 02:10:52 pm] [ERROR] [SCRAPE 17] DOWNLOAD FAILED — URL: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2 | Media: image CKCQwgLhY63 (slide 1). Continuing with the next media/post.
+Error: Downloader returned no post details for image CKCQwgLhY63 (slide 1).
+    at InstaScraper.scrapeProfile (D:\Jitu\Ideas and projects\instaAuto-v2\modules\InstagramModules\InstagramScraper.js:127:23)
+    at async runPhase (D:\Jitu\Ideas and projects\instaAuto-v2\index.js:14:12)
+    at async main (D:\Jitu\Ideas and projects\instaAuto-v2\index.js:35:25)
+[02/12/2026, 02:10:52 pm] [INFO] [SCRAPE 17] SKIP — already downloaded: image CKCQwgLhY63 (slide 2)
+[02/12/2026, 02:10:52 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:10:53 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:10:54 pm] [INFO] [SCRAPE post 14/14 | view 18] Processing: https://www.instagram.com/p/CHskJYnBvpy/
+[02/12/2026, 02:10:54 pm] [INFO] [SCRAPE 18] DOWNLOAD START — image CHskJYnBvpy
+[02/12/2026, 02:10:55 pm] [INFO] Image saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg (43.9 KB)
+[02/12/2026, 02:10:55 pm] [SUCCESS] [SCRAPE 18] DOWNLOAD SUCCESS — image CHskJYnBvpy
+[02/12/2026, 02:10:55 pm] [INFO] PHASE 1/3: SCRAPING — summary
+[02/12/2026, 02:10:55 pm] [INFO] Post views processed: 18 | Media downloads succeeded: 17 | Media/post failures: 2 | Time: 187.4s
+[02/12/2026, 02:10:55 pm] [SUCCESS] PHASE 1/3: SCRAPING — finished for Jitendra_goswami132
+[02/12/2026, 02:11:09 pm] [INFO] ============================================================
+[02/12/2026, 02:11:09 pm] [INFO] PHASE 2/3: MEDIA EDITING
+[02/12/2026, 02:11:12 pm] [INFO] ============================================================
+[02/12/2026, 02:11:12 pm] [INFO] PHASE 2/3: MEDIA EDITING — starting sequential batch
+[02/12/2026, 02:11:12 pm] [INFO] Scanning data directory: D:\Jitu\Ideas and projects\data
+[02/12/2026, 02:11:12 pm] [WARNING] Media editing skipped: data directory does not exist: D:\Jitu\Ideas and projects\data
+[02/12/2026, 02:13:31 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[02/12/2026, 02:13:31 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[02/12/2026, 02:13:31 pm] [INFO] Background worker timers are not started by this entry point.
+[02/12/2026, 02:13:32 pm] [INFO] ============================================================
+[02/12/2026, 02:13:32 pm] [INFO] PHASE 1/3: SCRAPING
+[02/12/2026, 02:13:39 pm] [INFO] Target Instagram profile: Jitendra_goswami132
+[02/12/2026, 02:13:39 pm] [INFO] PHASE 1/3: SCRAPING — starting profile: Jitendra_goswami132
+[02/12/2026, 02:13:39 pm] [INFO] Maximum posts requested: 9007199254740991
+[02/12/2026, 02:13:39 pm] [INFO] Initializing browser for profile target: 2
+[02/12/2026, 02:13:40 pm] [INFO] Browser initialized successfully for profile: undefined
+[02/12/2026, 02:13:40 pm] [INFO] Navigating to profile: https://www.instagram.com/Jitendra_goswami132/
+[02/12/2026, 02:13:40 pm] [INFO] Page.navigateTo(https://www.instagram.com/Jitendra_goswami132/) called.
+[02/12/2026, 02:13:46 pm] [INFO] Completed Navigation to https://www.instagram.com/p/CHskJYnBvpy/
+[02/12/2026, 02:13:46 pm] [INFO] Already on profile: https://www.instagram.com/Jitendra_goswami132/, But waiting for page load.
+[02/12/2026, 02:13:46 pm] [INFO] Profile reports 14 post(s); scraping up to 14.
+[02/12/2026, 02:13:46 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[02/12/2026, 02:13:46 pm] [INFO] selectorString: div[role="dialog"] article
+[02/12/2026, 02:13:46 pm] [INFO] [SCRAPE post 1/14 | view 1] Processing: https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:13:46 pm] [INFO] [SCRAPE 1] SKIP — already downloaded: image CwB-tVwREKJ
+[02/12/2026, 02:13:46 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CwB-tVwREKJ/
+[02/12/2026, 02:13:47 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:13:48 pm] [INFO] [SCRAPE post 2/14 | view 2] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:13:48 pm] [INFO] [SCRAPE 2] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:13:48 pm] [INFO] [SCRAPE 2] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:13:48 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=1
+[02/12/2026, 02:13:48 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:13:50 pm] [INFO] [SCRAPE post 2/14 | view 3] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:13:50 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:13:50 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:13:50 pm] [INFO] [SCRAPE 3] SKIP — already downloaded: image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:13:50 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CgvgvLPL8G5/?img_index=2
+[02/12/2026, 02:13:51 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:13:52 pm] [INFO] [SCRAPE post 2/14 | view 4] Processing: https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:13:52 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 1)
+[02/12/2026, 02:13:52 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 2)
+[02/12/2026, 02:13:52 pm] [INFO] [SCRAPE 4] SKIP — already downloaded: image CgvgvLPL8G5 (slide 3)
+[02/12/2026, 02:13:52 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvgvLPL8G5/?img_index=3
+[02/12/2026, 02:13:53 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:13:54 pm] [INFO] [SCRAPE post 3/14 | view 5] Processing: https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:13:54 pm] [INFO] [SCRAPE 5] SKIP — already downloaded: video CgvdfOZlGdo
+[02/12/2026, 02:13:54 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgvdfOZlGdo/
+[02/12/2026, 02:13:55 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:13:56 pm] [INFO] [SCRAPE post 4/14 | view 6] Processing: https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:13:56 pm] [INFO] [SCRAPE 6] SKIP — already downloaded: video CgBN1EXFDkl
+[02/12/2026, 02:13:56 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CgBN1EXFDkl/
+[02/12/2026, 02:13:57 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:13:59 pm] [INFO] [SCRAPE post 5/14 | view 7] Processing: https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:13:59 pm] [INFO] [SCRAPE 7] SKIP — already downloaded: image CboYWdMrYit
+[02/12/2026, 02:13:59 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CboYWdMrYit/
+[02/12/2026, 02:13:59 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:01 pm] [INFO] [SCRAPE post 6/14 | view 8] Processing: https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:14:01 pm] [INFO] [SCRAPE 8] SKIP — already downloaded: image CXlj_u4F2QH
+[02/12/2026, 02:14:01 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CXlj_u4F2QH/
+[02/12/2026, 02:14:01 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:03 pm] [INFO] [SCRAPE post 7/14 | view 9] Processing: https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:14:03 pm] [INFO] [SCRAPE 9] SKIP — already downloaded: image CWDXm0fvnlV
+[02/12/2026, 02:14:03 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CWDXm0fvnlV/
+[02/12/2026, 02:14:03 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:05 pm] [INFO] [SCRAPE post 8/14 | view 10] Processing: https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:14:05 pm] [INFO] [SCRAPE 10] SKIP — already downloaded: video CV9guxmlx8l
+[02/12/2026, 02:14:05 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9guxmlx8l/
+[02/12/2026, 02:14:06 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:07 pm] [INFO] [SCRAPE post 9/14 | view 11] Processing: https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:14:07 pm] [INFO] [SCRAPE 11] SKIP — already downloaded: image CV9de-6Fudj
+[02/12/2026, 02:14:07 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CV9de-6Fudj/
+[02/12/2026, 02:14:08 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:09 pm] [INFO] [SCRAPE post 10/14 | view 12] Processing: https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:14:09 pm] [INFO] [SCRAPE 12] SKIP — already downloaded: image CVkrbKTvQwv
+[02/12/2026, 02:14:09 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkrbKTvQwv/
+[02/12/2026, 02:14:10 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:12 pm] [INFO] [SCRAPE post 11/14 | view 13] Processing: https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:14:12 pm] [INFO] [SCRAPE 13] SKIP — already downloaded: video CVkqUXhlLpC
+[02/12/2026, 02:14:12 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVkqUXhlLpC/
+[02/12/2026, 02:14:12 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:14 pm] [INFO] [SCRAPE post 12/14 | view 14] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:14:14 pm] [INFO] [SCRAPE 14] SKIP — already downloaded: image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:14:14 pm] [INFO] [SCRAPE 14] SKIP — already downloaded: image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:14:14 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CVVAEbAhGHp/?img_index=3
+[02/12/2026, 02:14:14 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:14:16 pm] [INFO] [SCRAPE post 12/14 | view 15] Processing: https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:14:16 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 1)
+[02/12/2026, 02:14:16 pm] [INFO] [SCRAPE 15] SKIP — already downloaded: image CVVAEbAhGHp (slide 2)
+[02/12/2026, 02:14:16 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CVVAEbAhGHp/?img_index=2
+[02/12/2026, 02:14:16 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:17 pm] [INFO] [SCRAPE post 13/14 | view 16] Processing: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:14:17 pm] [INFO] [SCRAPE 16] DOWNLOAD START — image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:14:17 pm] [INFO] Already exists, skipping: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:14:17 pm] [SUCCESS] [SCRAPE 16] DOWNLOAD SUCCESS — image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:14:17 pm] [INFO] [SCRAPE 16] SKIP — already downloaded: image CKCQwgLhY63 (slide 2)
+[02/12/2026, 02:14:17 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:14:17 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[02/12/2026, 02:14:19 pm] [INFO] [SCRAPE post 13/14 | view 17] Processing: https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:14:19 pm] [INFO] [SCRAPE 17] SKIP — already downloaded: image CKCQwgLhY63 (slide 1)
+[02/12/2026, 02:14:19 pm] [INFO] [SCRAPE 17] SKIP — already downloaded: image CKCQwgLhY63 (slide 2)
+[02/12/2026, 02:14:19 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/CKCQwgLhY63/?img_index=2
+[02/12/2026, 02:14:19 pm] [INFO] selectorString: [aria-label="Next"]
+[02/12/2026, 02:14:21 pm] [INFO] [SCRAPE post 14/14 | view 18] Processing: https://www.instagram.com/p/CHskJYnBvpy/
+[02/12/2026, 02:14:21 pm] [INFO] [SCRAPE 18] SKIP — already downloaded: image CHskJYnBvpy
+[02/12/2026, 02:14:21 pm] [INFO] PHASE 1/3: SCRAPING — summary
+[02/12/2026, 02:14:21 pm] [INFO] Post views processed: 18 | Media downloads succeeded: 1 | Media/post failures: 0 | Time: 41.2s
+[02/12/2026, 02:14:21 pm] [SUCCESS] PHASE 1/3: SCRAPING — finished for Jitendra_goswami132
+[02/12/2026, 02:14:21 pm] [INFO] ============================================================
+[02/12/2026, 02:14:21 pm] [INFO] PHASE 2/3: MEDIA EDITING
+[02/12/2026, 02:15:48 pm] [INFO] ============================================================
+[02/12/2026, 02:15:48 pm] [INFO] PHASE 2/3: MEDIA EDITING — starting sequential batch
+[02/12/2026, 02:15:48 pm] [INFO] Scanning data directory: D:\Jitu\Ideas and projects\instaAuto-v2\data
+[02/12/2026, 02:15:48 pm] [INFO] Media scan complete. Found 18 original media file(s).
+[02/12/2026, 02:15:48 pm] [INFO] [1/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:15:48 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:15:51 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:15:51 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.json
+[02/12/2026, 02:15:51 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:51 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:15:51 pm] [SUCCESS] [1/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:15:51 pm] [INFO] [2/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:15:51 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:15:52 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:15:52 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.json
+[02/12/2026, 02:15:52 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:52 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:15:52 pm] [SUCCESS] [2/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:15:52 pm] [INFO] [3/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:15:52 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:15:53 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:15:53 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.json
+[02/12/2026, 02:15:53 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:53 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:15:53 pm] [SUCCESS] [3/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:15:53 pm] [INFO] [4/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:15:53 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:15:54 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:15:54 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.json
+[02/12/2026, 02:15:54 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:54 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:15:54 pm] [SUCCESS] [4/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:15:54 pm] [INFO] [5/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:15:54 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:15:55 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:15:55 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.json
+[02/12/2026, 02:15:55 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:55 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:15:55 pm] [SUCCESS] [5/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:15:55 pm] [INFO] [6/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:15:55 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:15:55 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:15:55 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.json
+[02/12/2026, 02:15:55 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:55 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:15:55 pm] [SUCCESS] [6/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:15:55 pm] [INFO] [7/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:15:55 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:15:56 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\edited_low_opac_jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:15:56 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.json
+[02/12/2026, 02:15:56 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:56 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:15:56 pm] [SUCCESS] [7/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:15:56 pm] [INFO] [8/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:15:56 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:15:57 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:15:57 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.json
+[02/12/2026, 02:15:57 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:15:57 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:15:57 pm] [SUCCESS] [8/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:15:57 pm] [INFO] [9/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:15:57 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:16:00 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:16:00 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.json
+[02/12/2026, 02:16:00 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:00 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:16:00 pm] [SUCCESS] [9/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:16:00 pm] [INFO] [10/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:16:00 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:16:01 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:16:01 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.json
+[02/12/2026, 02:16:01 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:01 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:16:01 pm] [SUCCESS] [10/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:16:01 pm] [INFO] [11/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:16:01 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:16:02 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:16:02 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.json
+[02/12/2026, 02:16:02 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:02 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:16:02 pm] [SUCCESS] [11/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:16:02 pm] [INFO] [12/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:16:02 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:16:03 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:16:03 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.json
+[02/12/2026, 02:16:03 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:03 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:16:03 pm] [SUCCESS] [12/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:16:03 pm] [INFO] [13/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:16:03 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:16:05 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:16:05 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.json
+[02/12/2026, 02:16:05 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:05 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:16:05 pm] [SUCCESS] [13/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:16:05 pm] [INFO] [14/18] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:16:05 pm] [INFO] Editing image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:16:06 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\edited_low_opac_jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:16:06 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.json
+[02/12/2026, 02:16:06 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:06 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:16:06 pm] [SUCCESS] [14/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:16:06 pm] [INFO] [15/18] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:16:06 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:16:22 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CgBN1EXFDkl.mp4
+[02/12/2026, 02:16:22 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.json
+[02/12/2026, 02:16:22 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:22 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:16:22 pm] [SUCCESS] [15/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:16:22 pm] [INFO] [16/18] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:16:22 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:16:34 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CgvdfOZlGdo.mp4
+[02/12/2026, 02:16:34 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.json
+[02/12/2026, 02:16:34 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:34 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:16:34 pm] [SUCCESS] [16/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:16:34 pm] [INFO] [17/18] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:16:34 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:16:44 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CV9guxmlx8l.mp4
+[02/12/2026, 02:16:44 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.json
+[02/12/2026, 02:16:44 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:44 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:16:44 pm] [SUCCESS] [17/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:16:44 pm] [INFO] [18/18] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:16:44 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:16:48 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\edited_jitendra_goswami132-CVkqUXhlLpC.mp4
+[02/12/2026, 02:16:48 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.json
+[02/12/2026, 02:16:48 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:16:48 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:16:48 pm] [SUCCESS] [18/18] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:16:48 pm] [INFO] PHASE 2/3: MEDIA EDITING — summary
+[02/12/2026, 02:16:48 pm] [INFO] Discovered: 18 | Already complete: 0 | Succeeded: 18 | Failed: 0 | Time: 60.0s
+[02/12/2026, 02:16:48 pm] [INFO] PHASE 2/3: MEDIA EDITING — finished
+[02/12/2026, 02:16:48 pm] [INFO] ============================================================
+[02/12/2026, 02:16:48 pm] [INFO] PHASE 3/3: CAPTION GENERATION
+[02/12/2026, 02:19:05 pm] [INFO] ============================================================
+[02/12/2026, 02:19:05 pm] [INFO] PHASE 3/3: CAPTION GENERATION — starting sequential batch
+[02/12/2026, 02:19:05 pm] [INFO] Scanning data directory: D:\Jitu\Ideas and projects\instaAuto-v2\data
+[02/12/2026, 02:19:05 pm] [INFO] Caption scan complete. Found 18 original media file(s).
+[02/12/2026, 02:19:05 pm] [INFO] [1/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:19:05 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:19:05 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:19:07 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz2x26eqeakcnvdns5q2va.
+[02/12/2026, 02:19:07 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.json
+[02/12/2026, 02:19:07 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:19:07 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:19:07 pm] [SUCCESS] [1/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[02/12/2026, 02:19:07 pm] [INFO] [2/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:19:07 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:19:07 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:19:22 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz3bg4e2esx2j1stc90sx8.
+[02/12/2026, 02:19:22 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.json
+[02/12/2026, 02:19:22 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:19:22 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:19:22 pm] [SUCCESS] [2/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[02/12/2026, 02:19:22 pm] [INFO] [3/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:19:22 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:19:22 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:19:36 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.1 seconds (attempt 1 of 2).
+[02/12/2026, 02:20:24 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz58bwef4b8apc86sm00rv.
+[02/12/2026, 02:20:24 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.json
+[02/12/2026, 02:20:24 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:20:24 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:20:24 pm] [SUCCESS] [3/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[02/12/2026, 02:20:24 pm] [INFO] [4/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:20:24 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:20:24 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:20:39 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz5q29ejr8drymanvanej5.
+[02/12/2026, 02:20:39 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.json
+[02/12/2026, 02:20:39 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:20:39 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:20:39 pm] [SUCCESS] [4/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[02/12/2026, 02:20:39 pm] [INFO] [5/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:20:39 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:20:39 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:20:53 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.4 seconds (attempt 1 of 2).
+[02/12/2026, 02:21:42 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz7m6fe6mbmwfthr4szhvg.
+[02/12/2026, 02:21:42 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.json
+[02/12/2026, 02:21:42 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:21:42 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:21:42 pm] [SUCCESS] [5/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[02/12/2026, 02:21:42 pm] [INFO] [6/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:21:42 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:21:42 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:21:56 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 32.4 seconds (attempt 1 of 2).
+[02/12/2026, 02:22:30 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz92q4e9sa2gkxtvh6qhn1.
+[02/12/2026, 02:22:30 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.json
+[02/12/2026, 02:22:30 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:22:30 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:22:30 pm] [SUCCESS] [6/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[02/12/2026, 02:22:30 pm] [INFO] [7/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:22:30 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:22:30 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:22:44 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tz9hapeeyr99bp13962h1j.
+[02/12/2026, 02:22:44 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.json
+[02/12/2026, 02:22:44 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:22:44 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:22:44 pm] [SUCCESS] [7/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[02/12/2026, 02:22:44 pm] [INFO] [8/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:22:44 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:22:44 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:22:58 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.0 seconds (attempt 1 of 2).
+[02/12/2026, 02:23:46 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzbe2cexc9zgxazydtmhe6.
+[02/12/2026, 02:23:46 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.json
+[02/12/2026, 02:23:46 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:23:46 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:23:46 pm] [SUCCESS] [8/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[02/12/2026, 02:23:46 pm] [INFO] [9/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:23:46 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:23:46 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:24:01 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzbwqcedw9p5btj8vhf5dr.
+[02/12/2026, 02:24:01 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.json
+[02/12/2026, 02:24:01 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:24:01 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:24:01 pm] [SUCCESS] [9/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[02/12/2026, 02:24:01 pm] [INFO] [10/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:24:01 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:24:01 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:24:15 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.0 seconds (attempt 1 of 2).
+[02/12/2026, 02:25:04 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzdsksewm8x00nyv0f6sax.
+[02/12/2026, 02:25:04 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.json
+[02/12/2026, 02:25:04 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:25:04 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:25:04 pm] [SUCCESS] [10/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[02/12/2026, 02:25:04 pm] [INFO] [11/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:25:04 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:25:04 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:25:19 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tze869erq86dt9btxmtmk4.
+[02/12/2026, 02:25:19 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.json
+[02/12/2026, 02:25:19 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:25:19 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:25:19 pm] [SUCCESS] [11/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[02/12/2026, 02:25:19 pm] [INFO] [12/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:25:19 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:25:19 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:25:33 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.0 seconds (attempt 1 of 2).
+[02/12/2026, 02:26:21 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzg50ye708qxn76qrm22a2.
+[02/12/2026, 02:26:21 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.json
+[02/12/2026, 02:26:21 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:26:21 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:26:21 pm] [SUCCESS] [12/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[02/12/2026, 02:26:21 pm] [INFO] [13/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:26:21 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:26:21 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:26:36 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzgkmdetwbrv9yxp9tmbd3.
+[02/12/2026, 02:26:36 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.json
+[02/12/2026, 02:26:36 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:26:36 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:26:36 pm] [SUCCESS] [13/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[02/12/2026, 02:26:36 pm] [INFO] [14/18] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:26:36 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:26:36 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:26:50 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.0 seconds (attempt 1 of 2).
+[02/12/2026, 02:27:38 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzjgfneq0rvkz25wpvkm4f.
+[02/12/2026, 02:27:38 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.json
+[02/12/2026, 02:27:38 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:27:38 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:27:38 pm] [SUCCESS] [14/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[02/12/2026, 02:27:38 pm] [INFO] [15/18] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:27:38 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:27:38 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:27:52 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 27.6 seconds (attempt 1 of 2).
+[02/12/2026, 02:28:22 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzktawe3497kkvznpbzmg4.
+[02/12/2026, 02:28:22 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.json
+[02/12/2026, 02:28:22 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:28:22 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:28:22 pm] [SUCCESS] [15/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[02/12/2026, 02:28:22 pm] [INFO] [16/18] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:28:22 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:28:22 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:28:35 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 47.2 seconds (attempt 1 of 2).
+[02/12/2026, 02:29:24 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tznqefekxt86j3bjxp1pm2.
+[02/12/2026, 02:29:24 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.json
+[02/12/2026, 02:29:24 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:29:24 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:29:24 pm] [SUCCESS] [16/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[02/12/2026, 02:29:24 pm] [INFO] [17/18] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:29:24 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:29:24 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:29:38 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 44.9 seconds (attempt 1 of 2).
+[02/12/2026, 02:30:24 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzqj3jekwtpdshqc2zpme3.
+[02/12/2026, 02:30:24 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.json
+[02/12/2026, 02:30:24 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:30:24 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:30:24 pm] [SUCCESS] [17/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[02/12/2026, 02:30:24 pm] [INFO] [18/18] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:30:24 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:30:24 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:30:38 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 44.9 seconds (attempt 1 of 2).
+[02/12/2026, 02:31:25 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m8tzscq8ebvvfdf3n0xqkxkf.
+[02/12/2026, 02:31:25 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.json
+[02/12/2026, 02:31:25 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\Jitendra_goswami132.json
+[02/12/2026, 02:31:25 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:31:25 pm] [SUCCESS] [18/18] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[02/12/2026, 02:31:25 pm] [INFO] PHASE 3/3: CAPTION GENERATION — summary
+[02/12/2026, 02:31:25 pm] [INFO] Discovered: 18 | Waiting for editing: 0 | Already complete: 0 | Succeeded: 18 | Failed: 0 | Time: 739.7s
+[02/12/2026, 02:31:25 pm] [INFO] PHASE 3/3: CAPTION GENERATION — finished
+[02/12/2026, 02:31:25 pm] [INFO] ============================================================
+[02/12/2026, 02:31:25 pm] [INFO] INSTA AUTO — FINAL RUN SUMMARY
+[02/12/2026, 02:31:25 pm] [INFO] Profile: Jitendra_goswami132
+[02/12/2026, 02:31:25 pm] [INFO] Scraping: {"success":true,"processedPostViews":18,"successfulMediaDownloads":1,"failedMediaDownloads":0}
+[02/12/2026, 02:31:25 pm] [INFO] Media editing: {"discovered":18,"alreadyComplete":0,"succeeded":18,"failed":0}
+[02/12/2026, 02:31:25 pm] [INFO] Caption generation: {"discovered":18,"waitingForEdit":0,"alreadyComplete":0,"succeeded":18,"failed":0}
+[02/12/2026, 02:31:25 pm] [INFO] Total execution time: 1073.5s
+[02/12/2026, 02:31:25 pm] [SUCCESS] All three sequential phases have finished.

@@ -63,80 +63,139 @@ class InstaScraper {
   /* ────────────────────────────── Scrape loop ────────────────────────────── */
 
   scrapeProfile = async (username, options = {}) => {
+    const scrapeStartedAt = Date.now();
+    let capture = null;
+    let processedPostViews = 0;
+    const uniquePostCodes = new Set();
+    let successfulMediaDownloads = 0;
+    let failedMediaDownloads = 0;
+
     try {
       ConfigManager.currentProfile ||= await ConfigManager.getProfile(username);
+      let { maxPosts = Number.MAX_SAFE_INTEGER } = options;
 
-      let { maxPosts = 50 } = options;
-
-      await Logger.logMSG(`Scraping posts from: ${username}`);
+      await Logger.info(`PHASE 1/3: SCRAPING — starting profile: ${username}`);
+      await Logger.info(`Maximum posts requested: ${Number.isFinite(maxPosts) ? maxPosts : "all available posts"}`);
       await Instagram.navigateToProfile(username);
 
       const currentProfile = await this.scrapeProfileMetadata(username);
-      if (currentProfile?.isPrivate) {
-        await Logger.logMSG(`Profile ${username} is private`);
-        return false;
+      if (!currentProfile) throw new Error(`Could not read profile metadata for ${username}.`);
+      if (currentProfile.isPrivate) {
+        await Logger.warn(`Profile ${username} is private. No posts can be scraped.`);
+        return { success: false, reason: "private-profile", processedPostViews, successfulMediaDownloads, failedMediaDownloads };
       }
-      if (currentProfile.postsCount === 0) {
-        await Logger.logMSG(`Profile ${username} has no posts to download.`);
-        return false;
+      if (!currentProfile.postsCount) {
+        await Logger.info(`Profile ${username} has no posts to download.`);
+        return { success: true, reason: "no-posts", processedPostViews, successfulMediaDownloads, failedMediaDownloads };
       }
-      if (currentProfile.postsCount < maxPosts) maxPosts = currentProfile.postsCount;
 
-      const capture = await this.startImageResponseCapture();
-      try {
-        await Browser.EnhancedPage.clickNotClickable('a[href*="/p/"], a[href*="/reel/"]');
-        await Browser.EnhancedPage.waitForElementRobust('div[role="dialog"] article');
+      maxPosts = Math.min(Number.isFinite(maxPosts) ? maxPosts : currentProfile.postsCount, currentProfile.postsCount);
+      await Logger.info(`Profile reports ${currentProfile.postsCount} post(s); scraping up to ${maxPosts}.`);
 
-        let isNextBtnExists,
-          postDetails,
-          postDownloaded = 0;
+      capture = await this.startImageResponseCapture();
+      await Browser.EnhancedPage.clickNotClickable('a[href*="/p/"], a[href*="/reel/"]');
+      await Browser.EnhancedPage.waitForElementRobust('div[role="dialog"] article');
 
-        do {
+      let shouldContinue = true;
+      while (shouldContinue && uniquePostCodes.size < maxPosts) {
+        const currentPostUrl = await Browser.page.url();
+        const currentPostCode = currentPostUrl.match(/\/(?:p|reel)\/([^/?]+)/)?.[1] || currentPostUrl;
+        uniquePostCodes.add(currentPostCode);
+        processedPostViews += 1;
+        await Logger.info(`[SCRAPE post ${uniquePostCodes.size}/${maxPosts} | view ${processedPostViews}] Processing: ${currentPostUrl}`);
+
+        try {
           let postMediaDetailsArr = await this.postMediaDetailsExtraction();
+          if (!Array.isArray(postMediaDetailsArr) || postMediaDetailsArr.length === 0) {
+            throw new Error("No downloadable media details were extracted from this post.");
+          }
 
           postMediaDetailsArr = await ConfigManager.checkPostStatus(postMediaDetailsArr);
+          for (let mediaIndex = 0; mediaIndex < postMediaDetailsArr.length; mediaIndex += 1) {
+            const postMediaDetails = postMediaDetailsArr[mediaIndex];
+            const mediaLabel = `${postMediaDetails.postType || "unknown"} ${postMediaDetails.postCode || "unknown"}${postMediaDetails.imgIndex ? ` (slide ${postMediaDetails.imgIndex})` : ""}`;
 
-          for (const postMediaDetails of postMediaDetailsArr) {
-            if (postMediaDetails.postNeedUpdate) {
-              console.log(`Starting download - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
-              postDetails = await this.downloadPostMedia(postMediaDetails, capture);
-              const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
-              if (isUpdated) await ConfigManager.writeCurrenProfileStatus();
-            } else {
-              // console.log(`Skiping Already downloaded - ${postMediaDetails.postCode}, imgIndex - ${postMediaDetails.imgIndex}`);
-              console.log(`Skiping Already downloaded - ${Browser.page.url()}`);
+            if (!postMediaDetails.postNeedUpdate) {
+              await Logger.info(`[SCRAPE ${processedPostViews}] SKIP — already downloaded: ${mediaLabel}`);
+              continue;
             }
 
-            await Browser.EnhancedPage.waitForPageLoad();
-          }
+            try {
+              await Logger.info(`[SCRAPE ${processedPostViews}] DOWNLOAD START — ${mediaLabel}`);
+              const postDetails = await this.downloadPostMedia(postMediaDetails, capture);
+              if (!postDetails || postDetails === false) {
+                throw new Error(`Downloader returned no post details for ${mediaLabel}.`);
+              }
 
-          const carouselNextBtnSelector = 'div[role="dialog"] article button[aria-label="Next"]';
-          let isCarouselNextBtnExists = await Browser.page.evaluate((selector) => !!document.querySelector(selector), carouselNextBtnSelector);
-          if (isCarouselNextBtnExists) {
-            await Browser.EnhancedPage.clickNotClickable(carouselNextBtnSelector);
-          } else {
-            isNextBtnExists = await Browser.page.evaluate(() => !!document.querySelector('[aria-label="Next"]'));
-            if (isNextBtnExists) await Browser.EnhancedPage.clickNotClickable('[aria-label="Next"]');
+              const isUpdated = await ConfigManager.updatePostStatus(postDetails, true);
+              if (!isUpdated) throw new Error(`Could not update profile post status for ${mediaLabel}.`);
+              await ConfigManager.writeCurrenProfileStatus();
+              successfulMediaDownloads += 1;
+              await Logger.success(`[SCRAPE ${processedPostViews}] DOWNLOAD SUCCESS — ${mediaLabel}`);
+            } catch (downloadError) {
+              failedMediaDownloads += 1;
+              await Logger.error(
+                `[SCRAPE ${processedPostViews}] DOWNLOAD FAILED — URL: ${currentPostUrl} | Media: ${mediaLabel}. Continuing with the next media/post.`,
+                downloadError
+              );
+            }
+
+            try {
+              await Browser.EnhancedPage.waitForPageLoad();
+            } catch (waitError) {
+              await Logger.warn(`Page-load wait failed after ${currentPostUrl}: ${waitError.message}`);
+            }
           }
-          postDownloaded++;
-          console.log(`Posts downloaded: ${postDownloaded}`);
-          await utils.randomDelay(1, 2);
-        } while (isNextBtnExists && postDownloaded < maxPosts);
-      } finally {
-        capture.stop();
+        } catch (postError) {
+          failedMediaDownloads += 1;
+          await Logger.error(
+            `[SCRAPE ${processedPostViews}] POST FAILED — URL: ${currentPostUrl}. Will attempt to navigate to the next post.`,
+            postError
+          );
+        }
+
+        // Prefer advancing through carousel slides first. Once the carousel ends,
+        // advance to the next post in the profile dialog.
+        const carouselNextSelector = 'div[role="dialog"] article button[aria-label="Next"]';
+        const hasCarouselNext = await Browser.page.evaluate((selector) => !!document.querySelector(selector), carouselNextSelector);
+        if (hasCarouselNext) {
+          await Logger.info(`Advancing to the next carousel slide for ${currentPostUrl}`);
+          await Browser.EnhancedPage.clickNotClickable(carouselNextSelector);
+          await Browser.EnhancedPage.waitForPageLoad();
+          shouldContinue = true;
+        } else {
+          const hasNextPost = await Browser.page.evaluate(() => !!document.querySelector('[aria-label="Next"]'));
+          if (hasNextPost && uniquePostCodes.size < maxPosts) {
+            await Logger.info(`Advancing to the next profile post after ${currentPostUrl}`);
+            await Browser.EnhancedPage.clickNotClickable('[aria-label="Next"]');
+            await Browser.EnhancedPage.waitForPageLoad();
+            shouldContinue = true;
+          } else {
+            shouldContinue = false;
+          }
+        }
+
+        if (shouldContinue) await utils.randomDelay(1, 2);
       }
+
+      const elapsedSeconds = ((Date.now() - scrapeStartedAt) / 1000).toFixed(1);
+      await Logger.info("PHASE 1/3: SCRAPING — summary");
+      await Logger.info(`Post views processed: ${processedPostViews} | Media downloads succeeded: ${successfulMediaDownloads} | Media/post failures: ${failedMediaDownloads} | Time: ${elapsedSeconds}s`);
+      await Logger.success(`PHASE 1/3: SCRAPING — finished for ${username}`);
+      return { success: true, processedPostViews, successfulMediaDownloads, failedMediaDownloads };
     } catch (error) {
-      await Logger.logMSG(`Failed to scrape posts from ${username}: ${error.message}`);
+      await Logger.error(`PHASE 1/3: SCRAPING — profile-level failure for ${username}.`, error);
       throw error;
+    } finally {
+      if (capture) capture.stop();
     }
-    console.log("All Posts scraping Done.");
   };
 
   /* ────────────────────────────── Extraction Post Media Details Must before Downloading ────────────────────────────── */
 
   postMediaDetailsExtraction = async () => {
     return await Browser.page.evaluate(() => {
-      const postCode = document.URL.split("/p/")[1]?.split("/")[0] || url.split("/reel/")[1]?.split("/")[0] || null;
+      const postCode = document.URL.split("/p/")[1]?.split("/")[0] || document.URL.split("/reel/")[1]?.split("/")[0] || null;
 
       let isCarouselPost = !!document
         .querySelector('div[aria-modal="true"][role="dialog"] article')
@@ -174,9 +233,10 @@ class InstaScraper {
   /* ────────────────────────────── Extraction Post MetaData ────────────────────────────── */
   scrapePostMetaData = async (postMediaDetails) => {
     try {
-      const postDescription = await Browser.page.evaluate(() => document.querySelectorAll("ul h1").textContent);
-      const numberOfLikes = await Browser.page.evaluate(() => document.querySelector('[href*="/liked_by/"]')?.textContent?.split(" ")[0] * 1);
-      const comments = await Browser.page.evaluate(() => {
+      let postURL = await Browser.page.url();
+      let postDescription = await Browser.page.evaluate(() => document.querySelectorAll("ul h1")[0]?.textContent);
+      let numberOfLikes = await Browser.page.evaluate(() => document.querySelector('[href*="/liked_by/"]')?.textContent?.split(" ")[0] * 1);
+      let comments = await Browser.page.evaluate(() => {
         /*   let arr = [];
         document.querySelectorAll("ul").forEach((el) => el.textContent.includes("Reply") && arr.push(el));
         let arr1 = arr.map((el) => el.querySelector("h3"));
@@ -190,7 +250,10 @@ class InstaScraper {
         return [...new Set(arr.map((el) => el.querySelector("h3").nextElementSibling.textContent))];
       });
 
-      const postDetails = { postDescription, numberOfLikes, comments, ...postMediaDetails };
+      if (!postDescription) postDescription = false;
+      if (!numberOfLikes) numberOfLikes = 0;
+      if (!comments) comments = [];
+      const postDetails = { postURL, postDescription, numberOfLikes, comments, ...postMediaDetails };
       const { username, profilePath } = ConfigManager.currentProfile;
       await fs.writeJson(
         path.resolve(
@@ -280,14 +343,17 @@ class InstaScraper {
 
       // Video
       else if (postMediaDetails.postType === "video") {
-        downloadPath = await this.downloadInstagramPostVideo();
+        downloadPath = await this.downloadInstagramPostVideo(postMediaDetails);
       }
 
-      const postDetails = await this.scrapePostMetaData(postMediaDetails);
+      if (!downloadPath) throw new Error(`Media download did not produce an output file for ${postMediaDetails.postLink || postMediaDetails.postCode || "unknown media"}.`);
 
+      const postDetails = await this.scrapePostMetaData(postMediaDetails);
+      if (!postDetails) throw new Error(`Post metadata extraction failed for ${postMediaDetails.postCode || "unknown post"}.`);
       return postDetails;
     } catch (error) {
-      console.error(error);
+      const failedUrl = postMediaDetails?.postURL || postMediaDetails?.postLink || "URL unavailable";
+      await Logger.error(`downloadPostMedia failed. URL: ${failedUrl}`, error);
       return false;
     }
   };
@@ -387,7 +453,7 @@ class InstaScraper {
 
   /* ────────────────────────────── Video Recording and Downloading that Recording ────────────────────────────── */
 
-  downloadInstagramPostVideo = async () => {
+  downloadInstagramPostVideo = async (postMediaDetails) => {
     const page = Browser.page;
     const isVideoPresent = await page.evaluate(() => !!document.querySelector("article video"));
     if (!isVideoPresent) {
@@ -396,7 +462,20 @@ class InstaScraper {
     }
 
     const { profilePath, username } = ConfigManager.currentProfile;
-    const videoSavePath = path.resolve(profilePath, "videos", `${username}-${Date.now()}.webm`);
+    const { postCode, imgIndex } = postMediaDetails || {};
+
+    if (!postCode) {
+      throw new Error("downloadInstagramPostVideo requires postCode to create a consistent video filename.");
+    }
+
+    // Match the naming convention used by image files and their JSON sidecars.
+    const videoFileName = `${username}-${postCode}${imgIndex ? `-${imgIndex}` : ""}.webm`;
+    const videoSavePath = path.resolve(profilePath, "videos", videoFileName);
+
+    if (await fs.pathExists(videoSavePath)) {
+      await Logger.logMSG(`Video already exists, skipping recording: ${videoSavePath}`);
+      return videoSavePath;
+    }
 
     const dataUrl = await page.evaluate(async (fnSource) => {
       const recordVideo = new Function(`return (${fnSource})`)();

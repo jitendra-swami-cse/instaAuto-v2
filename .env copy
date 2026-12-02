@@ -16,10 +16,6 @@ API_URL=https://automation-db-api-render-service.onrender.com/api/v1
 # Minimum day after that check for new resource data online
 MIN_DAYS_TO_CHECK_RESOURCE=7
 
-
-# BackGorund Media Editing Worker Settings
-backGroundEditorProcess=true
-
 # Scan data directory every 60 seconds
 MEDIA_EDITOR_SCAN_INTERVAL_MS=60000
 
@@ -31,3 +27,16 @@ MEDIA_EDITOR_REQUIRED_STABLE_SCANS=2
 
 # Retry failed editing after 600 seconds means 10 minutes
 MEDIA_EDITOR_RETRY_DELAY_MS=600000
+
+# Groq API Settings for description suggestions
+GROQ_API_KEY=Your_Groq_API_Key_Here
+
+GROQ_VISION_MODEL=qwen/qwen3.8-27b
+GROQ_WHISPER_MODEL=whisper-large-v3-turbo
+
+GROQ_TRANSCRIBE_AUDIO=false
+
+GROQ_TEST_CAPTION_COUNT=3
+GROQ_REQUEST_TIMEOUT_MS=120000
+
+GROQ_TEST_KEEP_FRAMES=false

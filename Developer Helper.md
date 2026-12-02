@@ -268,3 +268,29 @@ One important distinction: This implementation searches `textContent`, so it can
 My recommendation is to keep `textContent` as the default for Instagram page-state detection. It is more useful when the platform renders messages in elements that are not immediately visible.
 
 One further improvement worth considering later is an optional `timeout` parameter, allowing `pageHasText()` to wait for dynamically rendered messages instead of checking only once.
+
+# Gemini description suggestions
+
+## Exmple code usage -
+
+```javascript
+import { generateCaptionSuggestions } from "./geminiCaptionGenerator.js";
+
+const result = await generateCaptionSuggestions({
+  post: {
+    postURL: "https://www.instagram.com/p/CXlj_u4F2QH/",
+    postDescription: "😜😜 No description 😜 Just aviy.... 😜",
+    numberOfLikes: 77,
+    comments: ["😂😍", "Ohhh kya bat h Bhai"],
+    postType: "image",
+  },
+
+  mediaPath: "./data/example.jpg",
+
+  captionCount: 10,
+
+  languagePreference: "Natural Indian Hinglish",
+});
+
+console.log(JSON.stringify(result, null, 2));
+```

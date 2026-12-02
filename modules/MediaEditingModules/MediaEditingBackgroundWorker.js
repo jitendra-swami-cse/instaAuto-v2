@@ -1,126 +1,67 @@
 const fs = require("fs-extra");
 const path = require("path");
 const MediaEditor = require("./MediaEditor.js");
+const Utils = require("../../utils/utils.js");
+const Logger = require("../CoreModules/Logger.js");
 
 const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff", ".gif", ".avif"]);
-
 const VIDEO_EXTENSIONS = new Set([".mp4", ".m4v", ".mov", ".webm", ".mkv", ".avi"]);
-
-const isTrue = (value) =>
-  String(value || "")
-    .trim()
-    .toLowerCase() === "true";
 
 class MediaEditingBackgroundWorker {
   constructor(options = {}) {
-    this.projectRoot = options.projectRoot || path.resolve(__dirname, "..", "..");
+    this.projectRoot = path.resolve(process.cwd());
     this.dataDirectory = options.dataDirectory || path.join(this.projectRoot, "data");
     this.editor = options.editor || MediaEditor;
+    this.logger = options.logger || Logger;
 
     this.scanIntervalMs = this._readPositiveInteger(process.env.MEDIA_EDITOR_SCAN_INTERVAL_MS, 15000);
     this.minimumFileAgeMs = this._readPositiveInteger(process.env.MEDIA_EDITOR_MINIMUM_FILE_AGE_MS, 10000);
     this.requiredStableScans = Math.max(2, this._readPositiveInteger(process.env.MEDIA_EDITOR_REQUIRED_STABLE_SCANS, 2));
     this.retryDelayMs = this._readPositiveInteger(process.env.MEDIA_EDITOR_RETRY_DELAY_MS, 60000);
+    this.enabled = this._isTrue(process.env.backGroundEditorProcess);
 
-    this.enabled = isTrue(process.env.backGroundEditorProcess);
     this.started = false;
     this.scanInProgress = false;
     this.scanTimer = null;
-
-    // File stability information is intentionally kept in memory.
-    // Existing edited outputs are the durable "already processed" marker.
     this.fileStates = new Map();
-    this.processingFiles = new Set();
     this.retryAfter = new Map();
+    this.processingFiles = new Set();
+  }
+
+  _isTrue(value) {
+    return (
+      String(value || "")
+        .trim()
+        .toLowerCase() === "true"
+    );
   }
 
   _readPositiveInteger(value, fallback) {
-    const parsed = Number.parseInt(value, 10);
-    return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback;
+    const parsedValue = Number.parseInt(value, 10);
+    return Number.isInteger(parsedValue) && parsedValue > 0 ? parsedValue : fallback;
   }
 
-  start() {
-    if (!this.enabled) {
-      console.log("[BackgroundMediaEditor] Disabled. Set backGroundEditorProcess=true in .env to enable.");
-      return false;
-    }
-
-    if (this.started) {
-      console.log("[BackgroundMediaEditor] Worker is already running.");
-      return true;
-    }
-
-    this.started = true;
-
-    console.log("[BackgroundMediaEditor] Starting background media editor.");
-    console.log(`[BackgroundMediaEditor] Data directory: ${this.dataDirectory}`);
-    console.log(`[BackgroundMediaEditor] Scan interval: ${this.scanIntervalMs} ms`);
-    console.log(`[BackgroundMediaEditor] Stability requirement: ${this.requiredStableScans} scans`);
-
-    // Start the first scan immediately. It is deliberately not awaited so
-    // application startup and Instagram scraping are not blocked.
-    this.scanOnce().catch((error) => {
-      console.error("[BackgroundMediaEditor] Initial scan failed:", error);
-    });
-
-    this.scanTimer = setInterval(() => {
-      this.scanOnce().catch((error) => {
-        console.error("[BackgroundMediaEditor] Scheduled scan failed:", error);
-      });
-    }, this.scanIntervalMs);
-
-    return true;
-  }
-
-  stop() {
-    if (this.scanTimer) {
-      clearInterval(this.scanTimer);
-      this.scanTimer = null;
-    }
-
-    this.started = false;
-    console.log("[BackgroundMediaEditor] Worker stopped.");
-  }
-
-  _isSupportedMedia(filePath) {
+  _getMediaType(filePath) {
     const extension = path.extname(filePath).toLowerCase();
-    return IMAGE_EXTENSIONS.has(extension) || VIDEO_EXTENSIONS.has(extension);
-  }
-
-  _isGeneratedFile(filePath) {
-    return path.basename(filePath).toLowerCase().startsWith("edited_");
-  }
-
-  _isTemporaryDirectory(directoryName) {
-    return directoryName.toLowerCase().startsWith("media_edit_");
-  }
-
-  _getExpectedOutputPath(inputPath) {
-    const extension = path.extname(inputPath).toLowerCase();
-    const parsed = path.parse(inputPath);
-
-    if (IMAGE_EXTENSIONS.has(extension)) {
-      const outputExtension = extension === ".webp" ? ".webp" : ".jpg";
-      return path.join(parsed.dir, `edited_low_opac_${parsed.name}${outputExtension}`);
-    }
-
-    if (VIDEO_EXTENSIONS.has(extension)) {
-      return path.join(parsed.dir, `edited_${parsed.name}.mp4`);
-    }
-
+    if (IMAGE_EXTENSIONS.has(extension)) return "image";
+    if (VIDEO_EXTENSIONS.has(extension)) return "video";
     return null;
   }
 
-  async _isOutputAlreadyAvailable(inputPath) {
-    const outputPath = this._getExpectedOutputPath(inputPath);
-    if (!outputPath || !(await fs.pathExists(outputPath))) return false;
+  _getExpectedOutputPath(inputPath) {
+    const mediaType = this._getMediaType(inputPath);
+    const parsedPath = path.parse(inputPath);
 
-    try {
-      const stats = await fs.stat(outputPath);
-      return stats.isFile() && stats.size > 0;
-    } catch {
-      return false;
+    if (mediaType === "image") {
+      const outputExtension = parsedPath.ext.toLowerCase() === ".webp" ? ".webp" : ".jpg";
+      return path.join(parsedPath.dir, `edited_low_opac_${parsedPath.name}${outputExtension}`);
     }
+
+    if (mediaType === "video") {
+      return path.join(parsedPath.dir, `edited_${parsedPath.name}.mp4`);
+    }
+
+    return null;
   }
 
   async _collectMediaFiles(directory, results = []) {
@@ -129,7 +70,7 @@ class MediaEditingBackgroundWorker {
     try {
       entries = await fs.readdir(directory, { withFileTypes: true });
     } catch (error) {
-      console.warn(`[BackgroundMediaEditor] Cannot read directory "${directory}": ${error.message}`);
+      await this.logger.warn(`Cannot read media directory "${directory}": ${error.message}`);
       return results;
     }
 
@@ -137,15 +78,15 @@ class MediaEditingBackgroundWorker {
       const fullPath = path.join(directory, entry.name);
 
       if (entry.isDirectory()) {
-        if (this._isTemporaryDirectory(entry.name)) continue;
-        await this._collectMediaFiles(fullPath, results);
+        if (!entry.name.toLowerCase().startsWith("media_edit_")) {
+          await this._collectMediaFiles(fullPath, results);
+        }
         continue;
       }
 
-      // Do not follow symlinks; only process regular files.
       if (!entry.isFile()) continue;
-      if (this._isGeneratedFile(fullPath)) continue;
-      if (!this._isSupportedMedia(fullPath)) continue;
+      if (entry.name.toLowerCase().startsWith("edited_")) continue;
+      if (!this._getMediaType(fullPath)) continue;
 
       results.push(fullPath);
     }
@@ -153,136 +94,306 @@ class MediaEditingBackgroundWorker {
     return results;
   }
 
-  _isFileStable(filePath, stats, now) {
-    const current = this.fileStates.get(filePath);
+  async _getValidFileStats(filePath) {
+    try {
+      const stats = await fs.stat(filePath);
+      return stats.isFile() && stats.size > 0 ? stats : null;
+    } catch {
+      return null;
+    }
+  }
 
-    if (!current || current.size !== stats.size || current.mtimeMs !== stats.mtimeMs) {
+  _isFileStable(filePath, stats, now) {
+    const previousState = this.fileStates.get(filePath);
+
+    if (!previousState || previousState.size !== stats.size || previousState.mtimeMs !== stats.mtimeMs) {
       this.fileStates.set(filePath, {
         size: stats.size,
         mtimeMs: stats.mtimeMs,
         stableScans: 1,
-        lastSeenAt: now,
       });
       return false;
     }
 
-    current.stableScans += 1;
-    current.lastSeenAt = now;
+    previousState.stableScans += 1;
 
-    const oldEnough = now - stats.mtimeMs >= this.minimumFileAgeMs;
-    const enoughStableScans = current.stableScans >= this.requiredStableScans;
-
-    return oldEnough && enoughStableScans;
+    return now - stats.mtimeMs >= this.minimumFileAgeMs && previousState.stableScans >= this.requiredStableScans;
   }
 
-  async _processFile(filePath) {
-    if (this.processingFiles.has(filePath)) return;
-    if (Date.now() < (this.retryAfter.get(filePath) || 0)) return;
+  _getRelatedJsonPath(mediaPath) {
+    return path.join(path.dirname(mediaPath), `${path.parse(mediaPath).name}.json`);
+  }
 
-    this.processingFiles.add(filePath);
+  _getProfileJsonPath(mediaPath) {
+    const profileDirectory = path.dirname(path.dirname(mediaPath));
+    const profileName = path.basename(profileDirectory);
+    return path.join(profileDirectory, `${profileName}.json`);
+  }
 
-    try {
-      if (await this._isOutputAlreadyAvailable(filePath)) {
-        return;
-      }
+  async _readJsonFile(filePath) {
+    if (!(await fs.pathExists(filePath))) return null;
+    return fs.readJson(filePath);
+  }
 
-      const extension = path.extname(filePath).toLowerCase();
-      const isImage = IMAGE_EXTENSIONS.has(extension);
+  async _writeJsonFile(filePath, data) {
+    await fs.writeJson(filePath, data, { spaces: 2 });
+  }
 
-      console.log(`[BackgroundMediaEditor] Editing ${isImage ? "image" : "video"}: ${filePath}`);
+  _findProfilePost(posts, mediaMetadata) {
+    if (!Array.isArray(posts)) return -1;
 
-      const result = isImage
-        ? await this.editor.imageEditor(filePath, {
+    return posts.findIndex((post) => post.postCode === mediaMetadata.postCode && (post.imgIndex ?? null) === (mediaMetadata.imgIndex ?? null));
+  }
+
+  async _updateMediaEditedMetadata(mediaPath) {
+    const metadataPath = this._getRelatedJsonPath(mediaPath);
+    const mediaMetadata = await this._readJsonFile(metadataPath);
+
+    if (!mediaMetadata) {
+      await this.logger.warn(`Edited media, but its sidecar JSON is missing: ${metadataPath}`);
+      return;
+    }
+
+    if (!mediaMetadata.mediaEdited) {
+      mediaMetadata.mediaEdited = Utils.getDateTime();
+      await this._writeJsonFile(metadataPath, mediaMetadata);
+      await this.logger.success(`Saved mediaEdited timestamp: ${metadataPath}`);
+    }
+
+    const profilePath = this._getProfileJsonPath(mediaPath);
+    const profileData = await this._readJsonFile(profilePath);
+
+    if (!profileData) {
+      await this.logger.warn(`Profile JSON is missing; mediaEdited was saved only in sidecar: ${profilePath}`);
+      return;
+    }
+
+    const postIndex = this._findProfilePost(profileData.posts, mediaMetadata);
+    if (postIndex === -1) {
+      await this.logger.warn(`Could not match postCode "${mediaMetadata.postCode}" in profile JSON: ${profilePath}`);
+      return;
+    }
+
+    const profilePost = profileData.posts[postIndex];
+
+    if (profilePost.mediaEdited !== mediaMetadata.mediaEdited) {
+      profilePost.mediaEdited = mediaMetadata.mediaEdited;
+      await this._writeJsonFile(profilePath, profileData);
+      await this.logger.success(`Updated mediaEdited in profile JSON: ${profilePath}`);
+    }
+  }
+
+  async _isMediaStageComplete(mediaPath) {
+    const editedPath = this._getExpectedOutputPath(mediaPath);
+    if (!(await this._getValidFileStats(editedPath))) return false;
+
+    const metadata = await this._readJsonFile(this._getRelatedJsonPath(mediaPath));
+    if (!metadata?.mediaEdited) return false;
+
+    const profileData = await this._readJsonFile(this._getProfileJsonPath(mediaPath));
+    if (!profileData) return false;
+
+    const postIndex = this._findProfilePost(profileData.posts, metadata);
+    if (postIndex === -1) return false;
+
+    return profileData.posts[postIndex].mediaEdited === metadata.mediaEdited;
+  }
+
+  async _editMedia(mediaPath) {
+    const mediaType = this._getMediaType(mediaPath);
+    await this.logger.info(`Editing ${mediaType}: ${mediaPath}`);
+
+    const editResult =
+      mediaType === "image"
+        ? await this.editor.imageEditor(mediaPath, {
             mirrorImage: true,
             highOpacityOverlay: false,
-            showConsoleLogs: false,
+            showConsoleLogs: true,
           })
-        : await this.editor.videoEditor(filePath, {
-            showConsoleLogs: false,
-          });
+        : await this.editor.videoEditor(mediaPath, { showConsoleLogs: true });
 
-      if (!result || result.success !== true || !result.outputFile) {
-        throw new Error("MediaEditor returned an unsuccessful or invalid result.");
+    if (!editResult?.success || !editResult.outputFile) {
+      throw new Error("MediaEditor did not return a successful result and output path.");
+    }
+
+    const outputStats = await this._getValidFileStats(editResult.outputFile);
+    if (!outputStats) {
+      throw new Error(`Edited output is missing or empty: ${editResult.outputFile}`);
+    }
+
+    await this.logger.success(`Edited output verified: ${editResult.outputFile}`);
+    return editResult.outputFile;
+  }
+
+  async _processFile(mediaPath) {
+    if (this.processingFiles.has(mediaPath)) return;
+    this.processingFiles.add(mediaPath);
+
+    try {
+      const expectedOutputPath = this._getExpectedOutputPath(mediaPath);
+      let outputStats = await this._getValidFileStats(expectedOutputPath);
+
+      if (!outputStats) {
+        await this._editMedia(mediaPath);
+        outputStats = await this._getValidFileStats(expectedOutputPath);
+      } else {
+        await this.logger.info(`Edited output already exists; skipping edit: ${expectedOutputPath}`);
       }
 
-      const outputStats = await fs.stat(result.outputFile);
-      if (!outputStats.isFile() || outputStats.size === 0) {
-        throw new Error(`Edited output is missing or empty: ${result.outputFile}`);
+      if (!outputStats) {
+        throw new Error(`Edited output verification failed: ${expectedOutputPath}`);
       }
 
-      this.retryAfter.delete(filePath);
-      console.log(`[BackgroundMediaEditor] Successfully edited: ${result.outputFile}`);
+      await this._updateMediaEditedMetadata(mediaPath);
+      this.retryAfter.delete(mediaPath);
+      await this.logger.success(`Media editing stage completed: ${mediaPath}`);
     } catch (error) {
-      this.retryAfter.set(filePath, Date.now() + this.retryDelayMs);
-      console.error(`[BackgroundMediaEditor] Failed to edit "${filePath}". ` + `Will retry after ${this.retryDelayMs} ms.\n${error.stack || error.message}`);
+      this.retryAfter.set(mediaPath, Date.now() + this.retryDelayMs);
+      await this.logger.error(`Failed to edit "${mediaPath}". Retry scheduled in ${this.retryDelayMs} ms.`, error);
     } finally {
-      this.processingFiles.delete(filePath);
+      this.processingFiles.delete(mediaPath);
     }
   }
 
   async scanOnce() {
-    if (!this.enabled || !this.started) return;
-    if (this.scanInProgress) {
-      console.log("[BackgroundMediaEditor] Previous scan is still running; skipping this cycle.");
-      return;
-    }
+    if (!this.enabled || !this.started || this.scanInProgress) return;
 
     this.scanInProgress = true;
 
     try {
       if (!(await fs.pathExists(this.dataDirectory))) {
-        console.warn(`[BackgroundMediaEditor] Data directory does not exist: ${this.dataDirectory}`);
+        await this.logger.warn(`Data directory does not exist: ${this.dataDirectory}`);
         return;
       }
 
       const now = Date.now();
       const mediaFiles = await this._collectMediaFiles(this.dataDirectory);
-      const seenFiles = new Set(mediaFiles);
+      const discoveredFiles = new Set(mediaFiles);
       const readyFiles = [];
 
-      for (const filePath of mediaFiles) {
-        if (this.processingFiles.has(filePath)) continue;
-        if (now < (this.retryAfter.get(filePath) || 0)) continue;
+      for (const mediaPath of mediaFiles) {
+        if (this.processingFiles.has(mediaPath) || now < (this.retryAfter.get(mediaPath) || 0)) continue;
 
-        let stats;
-        try {
-          stats = await fs.stat(filePath);
-        } catch {
-          continue;
+        const stats = await this._getValidFileStats(mediaPath);
+        if (!stats || !this._isFileStable(mediaPath, stats, now)) continue;
+
+        if (!(await this._isMediaStageComplete(mediaPath))) {
+          readyFiles.push(mediaPath);
         }
-
-        if (!stats.isFile() || stats.size === 0) continue;
-
-        const stable = this._isFileStable(filePath, stats, now);
-        if (!stable) continue;
-
-        if (await this._isOutputAlreadyAvailable(filePath)) continue;
-
-        readyFiles.push(filePath);
       }
 
-      // Remove stale tracking entries for files that were deleted or moved.
       for (const trackedPath of this.fileStates.keys()) {
-        if (!seenFiles.has(trackedPath) && !this.processingFiles.has(trackedPath)) {
+        if (!discoveredFiles.has(trackedPath)) {
           this.fileStates.delete(trackedPath);
           this.retryAfter.delete(trackedPath);
         }
       }
 
-      if (readyFiles.length > 0) {
-        console.log(`[BackgroundMediaEditor] ${readyFiles.length} stable media file(s) ready for editing.`);
+      if (readyFiles.length) {
+        await this.logger.info(`${readyFiles.length} stable media file(s) ready for editing.`);
       }
 
-      // Sequential processing limits CPU and disk pressure while scraping continues.
-      for (const filePath of readyFiles) {
-        await this._processFile(filePath);
+      // Sequential execution keeps FFmpeg/Pillow resource usage predictable.
+      for (const mediaPath of readyFiles) {
+        await this._processFile(mediaPath);
       }
     } catch (error) {
-      console.error("[BackgroundMediaEditor] Scan error:", error);
+      await this.logger.error("Media editing scan failed.", error);
     } finally {
       this.scanInProgress = false;
     }
   }
+
+  /** Run a complete, one-shot editing pass. No timers or background worker are started. */
+  async runBatch() {
+    const startedAt = Date.now();
+    const summary = { discovered: 0, alreadyComplete: 0, succeeded: 0, failed: 0 };
+
+    await this.logger.info("============================================================");
+    await this.logger.info("PHASE 2/3: MEDIA EDITING — starting sequential batch");
+    await this.logger.info(`Scanning data directory: ${this.dataDirectory}`);
+
+    if (!(await fs.pathExists(this.dataDirectory))) {
+      await this.logger.warn(`Media editing skipped: data directory does not exist: ${this.dataDirectory}`);
+      return summary;
+    }
+
+    let mediaFiles = [];
+    try {
+      mediaFiles = await this._collectMediaFiles(this.dataDirectory);
+    } catch (error) {
+      await this.logger.error("Could not scan media files for editing.", error);
+      return summary;
+    }
+
+    mediaFiles.sort((a, b) => a.localeCompare(b));
+    summary.discovered = mediaFiles.length;
+    await this.logger.info(`Media scan complete. Found ${mediaFiles.length} original media file(s).`);
+
+    for (let index = 0; index < mediaFiles.length; index += 1) {
+      const mediaPath = mediaFiles[index];
+      const progress = `[${index + 1}/${mediaFiles.length}]`;
+
+      try {
+        if (await this._isMediaStageComplete(mediaPath)) {
+          summary.alreadyComplete += 1;
+          await this.logger.info(`${progress} SKIP — editing already complete: ${mediaPath}`);
+          continue;
+        }
+
+        await this.logger.info(`${progress} START — ${this._getMediaType(mediaPath)}: ${mediaPath}`);
+        await this._processFile(mediaPath);
+
+        if (await this._isMediaStageComplete(mediaPath)) {
+          summary.succeeded += 1;
+          await this.logger.success(`${progress} COMPLETE — ${mediaPath}`);
+        } else {
+          summary.failed += 1;
+          await this.logger.error(`${progress} FAILED — editing did not reach a fully synchronized state: ${mediaPath}`);
+        }
+      } catch (error) {
+        summary.failed += 1;
+        await this.logger.error(`${progress} FAILED — continuing with the next media file: ${mediaPath}`, error);
+      }
+    }
+
+    const elapsedSeconds = ((Date.now() - startedAt) / 1000).toFixed(1);
+    await this.logger.info("PHASE 2/3: MEDIA EDITING — summary");
+    await this.logger.info(
+      `Discovered: ${summary.discovered} | Already complete: ${summary.alreadyComplete} | Succeeded: ${summary.succeeded} | Failed: ${summary.failed} | Time: ${elapsedSeconds}s`,
+    );
+    await this.logger.info("PHASE 2/3: MEDIA EDITING — finished");
+    return summary;
+  }
+
+  start() {
+    if (!this.enabled) {
+      this.logger.info("Background media editing is disabled.");
+      return false;
+    }
+
+    if (this.started) return true;
+
+    this.started = true;
+    this.logger.info(`Starting media editing worker. Data directory: ${this.dataDirectory}`);
+    this.logger.info(`Media editing scan interval: ${this.scanIntervalMs} ms`);
+
+    this.scanOnce();
+
+    this.scanTimer = setInterval(() => {
+      this.scanOnce();
+    }, this.scanIntervalMs);
+
+    return true;
+  }
+
+  stop() {
+    if (this.scanTimer) clearInterval(this.scanTimer);
+    this.scanTimer = null;
+    this.started = false;
+    this.logger.info("Media editing worker stopped.");
+  }
 }
 
 module.exports = new MediaEditingBackgroundWorker();
+module.exports.MediaEditingBackgroundWorker = MediaEditingBackgroundWorker;

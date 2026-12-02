@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "start": "node ./index.js",
-    "test": "node ./MediaEditingTestScript.js",
-    "test1": "node ./testScript.js"
+    "test": "node ./GroqCaptionGeneratorTest.js",
+    "test:captions": "node ./GroqCaptionGeneratorTest.js"
   },
   "type": "commonjs",
   "keywords": [],
