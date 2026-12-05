@@ -70,9 +70,12 @@ class ConfigManager {
 
   getProfile = async (username) => {
     const profilePath = path.resolve(process.cwd(), "data", username, `${username}.json`);
-    const profileData = await this.loadJson(profilePath, { posts: [] });
-    profileData.posts ||= [];
-    return profileData;
+    const profileData = await this.loadJson(profilePath);
+    if (!profileData) {
+      console.log(`Profile data for ${username} not found. Ensure the directory structure is created even if the profile data doesn't exist`);
+      await this.createProfileStructure(username); // Ensure the directory structure is created even if the profile data doesn't exist
+    }
+    return { username, posts: [] };
   };
 
   /* ────────────────────────────── Check status of current Profile or Post ────────────────────────────── */

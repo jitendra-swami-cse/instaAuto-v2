@@ -1,0 +1,923 @@
+[04/12/2026, 01:54:13 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:54:13 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:54:13 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:54:13 pm] [INFO] ============================================================
+[04/12/2026, 01:54:13 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 01:54:57 pm] [INFO] Target Instagram profile: whos._.bear
+[04/12/2026, 01:55:02 pm] [INFO] PHASE 1/3: SCRAPING — starting profile: whos._.bear
+[04/12/2026, 01:55:02 pm] [INFO] Maximum posts requested: 9007199254740991
+[04/12/2026, 01:55:02 pm] [INFO] Initializing browser for profile target: 2
+[04/12/2026, 01:55:06 pm] [INFO] Browser initialized successfully for profile: undefined
+[04/12/2026, 01:55:06 pm] [INFO] Navigating to profile: https://www.instagram.com/whos._.bear/
+[04/12/2026, 01:55:06 pm] [INFO] Page.navigateTo(https://www.instagram.com/whos._.bear/) called.
+[04/12/2026, 01:55:17 pm] [INFO] Completed Navigation to chrome://new-tab-page/
+[04/12/2026, 01:56:57 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:56:57 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:56:57 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:56:57 pm] [INFO] ============================================================
+[04/12/2026, 01:56:57 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 01:57:03 pm] [INFO] Target Instagram profile: whos._.bear
+[04/12/2026, 01:57:26 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:57:26 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:57:26 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:57:26 pm] [INFO] ============================================================
+[04/12/2026, 01:57:26 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 01:59:04 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:59:04 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:59:04 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:59:04 pm] [INFO] ============================================================
+[04/12/2026, 01:59:04 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 01:59:11 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:59:11 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:59:11 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:59:11 pm] [INFO] ============================================================
+[04/12/2026, 01:59:11 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 01:59:29 pm] [INFO] Target Instagram profile: whos._.bear
+[04/12/2026, 01:59:41 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 01:59:42 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 01:59:42 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 01:59:42 pm] [INFO] ============================================================
+[04/12/2026, 01:59:42 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 02:00:02 pm] [INFO] Target Instagram profile: whos._.bear
+[04/12/2026, 02:00:51 pm] [INFO] Starting Insta Auto in sequential, foreground mode.
+[04/12/2026, 02:00:51 pm] [INFO] Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.
+[04/12/2026, 02:00:51 pm] [INFO] Background worker timers are not started by this entry point.
+[04/12/2026, 02:00:51 pm] [INFO] ============================================================
+[04/12/2026, 02:00:51 pm] [INFO] PHASE 1/3: SCRAPING
+[04/12/2026, 02:00:52 pm] [INFO] Target Instagram profile: whos._.bear
+[04/12/2026, 02:01:03 pm] [INFO] PHASE 1/3: SCRAPING — starting profile: whos._.bear
+[04/12/2026, 02:01:05 pm] [INFO] Maximum posts requested: 80
+[04/12/2026, 02:01:06 pm] [INFO] Initializing browser for profile target: 2
+[04/12/2026, 02:01:06 pm] [INFO] Browser initialized successfully for profile: undefined
+[04/12/2026, 02:01:06 pm] [INFO] Already on profile: https://www.instagram.com/whos._.bear/, But waiting for page load.
+[04/12/2026, 02:01:47 pm] [INFO] Already on profile: https://www.instagram.com/whos._.bear/, But waiting for page load.
+[04/12/2026, 02:02:04 pm] [INFO] Profile reports 57 post(s); scraping up to 57.
+[04/12/2026, 02:02:05 pm] [INFO] selectorString: a[href*="/p/"], a[href*="/reel/"]
+[04/12/2026, 02:02:05 pm] [INFO] selectorString: div[role="dialog"] article
+[04/12/2026, 02:02:05 pm] [INFO] [SCRAPE post 1/57 | view 1] Processing: https://www.instagram.com/p/DcVSuolMoxP/
+[04/12/2026, 02:02:05 pm] [INFO] [SCRAPE 1] DOWNLOAD START — video DcVSuolMoxP
+[04/12/2026, 02:02:05 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcVSuolMoxP.webm
+[04/12/2026, 02:02:05 pm] [SUCCESS] [SCRAPE 1] DOWNLOAD SUCCESS — video DcVSuolMoxP
+[04/12/2026, 02:02:05 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcVSuolMoxP/
+[04/12/2026, 02:02:06 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:07 pm] [INFO] [SCRAPE post 2/57 | view 2] Processing: https://www.instagram.com/p/DfKgnAWiOjr/
+[04/12/2026, 02:02:07 pm] [INFO] [SCRAPE 2] DOWNLOAD START — video DfKgnAWiOjr
+[04/12/2026, 02:02:07 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfKgnAWiOjr.webm
+[04/12/2026, 02:02:07 pm] [SUCCESS] [SCRAPE 2] DOWNLOAD SUCCESS — video DfKgnAWiOjr
+[04/12/2026, 02:02:07 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfKgnAWiOjr/
+[04/12/2026, 02:02:07 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:09 pm] [INFO] [SCRAPE post 3/57 | view 3] Processing: https://www.instagram.com/p/Dgc2CzuiN3R/
+[04/12/2026, 02:02:09 pm] [INFO] [SCRAPE 3] DOWNLOAD START — video Dgc2CzuiN3R
+[04/12/2026, 02:02:19 pm] [INFO] Video saved: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.webm (2.38 MB)
+[04/12/2026, 02:02:19 pm] [SUCCESS] [SCRAPE 3] DOWNLOAD SUCCESS — video Dgc2CzuiN3R
+[04/12/2026, 02:02:19 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dgc2CzuiN3R/
+[04/12/2026, 02:02:20 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:22 pm] [INFO] [SCRAPE post 4/57 | view 4] Processing: https://www.instagram.com/p/DgZ2efPiFqW/
+[04/12/2026, 02:02:22 pm] [INFO] [SCRAPE 4] DOWNLOAD START — video DgZ2efPiFqW
+[04/12/2026, 02:02:22 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgZ2efPiFqW.webm
+[04/12/2026, 02:02:22 pm] [SUCCESS] [SCRAPE 4] DOWNLOAD SUCCESS — video DgZ2efPiFqW
+[04/12/2026, 02:02:22 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgZ2efPiFqW/
+[04/12/2026, 02:02:22 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:24 pm] [INFO] [SCRAPE post 5/57 | view 5] Processing: https://www.instagram.com/p/DgXehfuCrwF/
+[04/12/2026, 02:02:24 pm] [INFO] [SCRAPE 5] DOWNLOAD START — video DgXehfuCrwF
+[04/12/2026, 02:02:24 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgXehfuCrwF.webm
+[04/12/2026, 02:02:24 pm] [SUCCESS] [SCRAPE 5] DOWNLOAD SUCCESS — video DgXehfuCrwF
+[04/12/2026, 02:02:24 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgXehfuCrwF/
+[04/12/2026, 02:02:24 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:26 pm] [INFO] [SCRAPE post 6/57 | view 6] Processing: https://www.instagram.com/p/DgUrsY4i9yb/
+[04/12/2026, 02:02:26 pm] [INFO] [SCRAPE 6] DOWNLOAD START — video DgUrsY4i9yb
+[04/12/2026, 02:02:26 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgUrsY4i9yb.webm
+[04/12/2026, 02:02:26 pm] [SUCCESS] [SCRAPE 6] DOWNLOAD SUCCESS — video DgUrsY4i9yb
+[04/12/2026, 02:02:26 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgUrsY4i9yb/
+[04/12/2026, 02:02:27 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:29 pm] [INFO] [SCRAPE post 7/57 | view 7] Processing: https://www.instagram.com/p/DgSD6QJCfJm/
+[04/12/2026, 02:02:29 pm] [INFO] [SCRAPE 7] DOWNLOAD START — video DgSD6QJCfJm
+[04/12/2026, 02:02:29 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgSD6QJCfJm.webm
+[04/12/2026, 02:02:29 pm] [SUCCESS] [SCRAPE 7] DOWNLOAD SUCCESS — video DgSD6QJCfJm
+[04/12/2026, 02:02:29 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgSD6QJCfJm/
+[04/12/2026, 02:02:29 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:31 pm] [INFO] [SCRAPE post 8/57 | view 8] Processing: https://www.instagram.com/p/DgO-4cJCQes/
+[04/12/2026, 02:02:31 pm] [INFO] [SCRAPE 8] DOWNLOAD START — video DgO-4cJCQes
+[04/12/2026, 02:02:31 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgO-4cJCQes.webm
+[04/12/2026, 02:02:31 pm] [SUCCESS] [SCRAPE 8] DOWNLOAD SUCCESS — video DgO-4cJCQes
+[04/12/2026, 02:02:31 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgO-4cJCQes/
+[04/12/2026, 02:02:32 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:33 pm] [INFO] [SCRAPE post 9/57 | view 9] Processing: https://www.instagram.com/p/DgH1Z7zixeE/
+[04/12/2026, 02:02:33 pm] [INFO] [SCRAPE 9] DOWNLOAD START — video DgH1Z7zixeE
+[04/12/2026, 02:02:33 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgH1Z7zixeE.webm
+[04/12/2026, 02:02:33 pm] [SUCCESS] [SCRAPE 9] DOWNLOAD SUCCESS — video DgH1Z7zixeE
+[04/12/2026, 02:02:33 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgH1Z7zixeE/
+[04/12/2026, 02:02:34 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:36 pm] [INFO] [SCRAPE post 10/57 | view 10] Processing: https://www.instagram.com/p/DgDFuA8NqyE/
+[04/12/2026, 02:02:36 pm] [INFO] [SCRAPE 10] DOWNLOAD START — video DgDFuA8NqyE
+[04/12/2026, 02:02:36 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgDFuA8NqyE.webm
+[04/12/2026, 02:02:36 pm] [SUCCESS] [SCRAPE 10] DOWNLOAD SUCCESS — video DgDFuA8NqyE
+[04/12/2026, 02:02:36 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgDFuA8NqyE/
+[04/12/2026, 02:02:36 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:38 pm] [INFO] [SCRAPE post 11/57 | view 11] Processing: https://www.instagram.com/p/DgAKM4fCbry/
+[04/12/2026, 02:02:38 pm] [INFO] [SCRAPE 11] DOWNLOAD START — video DgAKM4fCbry
+[04/12/2026, 02:02:38 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgAKM4fCbry.webm
+[04/12/2026, 02:02:38 pm] [SUCCESS] [SCRAPE 11] DOWNLOAD SUCCESS — video DgAKM4fCbry
+[04/12/2026, 02:02:38 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DgAKM4fCbry/
+[04/12/2026, 02:02:39 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:40 pm] [INFO] [SCRAPE post 12/57 | view 12] Processing: https://www.instagram.com/p/Df9zBBGiAry/
+[04/12/2026, 02:02:40 pm] [INFO] [SCRAPE 12] DOWNLOAD START — video Df9zBBGiAry
+[04/12/2026, 02:02:40 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df9zBBGiAry.webm
+[04/12/2026, 02:02:40 pm] [SUCCESS] [SCRAPE 12] DOWNLOAD SUCCESS — video Df9zBBGiAry
+[04/12/2026, 02:02:40 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Df9zBBGiAry/
+[04/12/2026, 02:02:41 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:43 pm] [INFO] [SCRAPE post 13/57 | view 13] Processing: https://www.instagram.com/p/Df4U5ipCUaU/
+[04/12/2026, 02:02:43 pm] [INFO] [SCRAPE 13] DOWNLOAD START — video Df4U5ipCUaU
+[04/12/2026, 02:02:43 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df4U5ipCUaU.webm
+[04/12/2026, 02:02:43 pm] [SUCCESS] [SCRAPE 13] DOWNLOAD SUCCESS — video Df4U5ipCUaU
+[04/12/2026, 02:02:43 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Df4U5ipCUaU/
+[04/12/2026, 02:02:43 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:45 pm] [INFO] [SCRAPE post 14/57 | view 14] Processing: https://www.instagram.com/p/DfzWJ_tsT1c/
+[04/12/2026, 02:02:45 pm] [INFO] [SCRAPE 14] DOWNLOAD START — video DfzWJ_tsT1c
+[04/12/2026, 02:02:45 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfzWJ_tsT1c.webm
+[04/12/2026, 02:02:45 pm] [SUCCESS] [SCRAPE 14] DOWNLOAD SUCCESS — video DfzWJ_tsT1c
+[04/12/2026, 02:02:45 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfzWJ_tsT1c/
+[04/12/2026, 02:02:46 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:47 pm] [INFO] [SCRAPE post 15/57 | view 15] Processing: https://www.instagram.com/p/DfuYzj3M_PW/
+[04/12/2026, 02:02:47 pm] [INFO] [SCRAPE 15] DOWNLOAD START — video DfuYzj3M_PW
+[04/12/2026, 02:02:47 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfuYzj3M_PW.webm
+[04/12/2026, 02:02:47 pm] [SUCCESS] [SCRAPE 15] DOWNLOAD SUCCESS — video DfuYzj3M_PW
+[04/12/2026, 02:02:47 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfuYzj3M_PW/
+[04/12/2026, 02:02:47 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:48 pm] [INFO] [SCRAPE post 16/57 | view 16] Processing: https://www.instagram.com/p/Dfouy5MsEQP/
+[04/12/2026, 02:02:48 pm] [INFO] [SCRAPE 16] DOWNLOAD START — video Dfouy5MsEQP
+[04/12/2026, 02:02:48 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfouy5MsEQP.webm
+[04/12/2026, 02:02:48 pm] [SUCCESS] [SCRAPE 16] DOWNLOAD SUCCESS — video Dfouy5MsEQP
+[04/12/2026, 02:02:48 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dfouy5MsEQP/
+[04/12/2026, 02:02:49 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:50 pm] [INFO] [SCRAPE post 17/57 | view 17] Processing: https://www.instagram.com/p/Dfl2oB3sQOd/
+[04/12/2026, 02:02:50 pm] [INFO] [SCRAPE 17] DOWNLOAD START — video Dfl2oB3sQOd
+[04/12/2026, 02:02:50 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfl2oB3sQOd.webm
+[04/12/2026, 02:02:50 pm] [SUCCESS] [SCRAPE 17] DOWNLOAD SUCCESS — video Dfl2oB3sQOd
+[04/12/2026, 02:02:50 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dfl2oB3sQOd/
+[04/12/2026, 02:02:51 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:53 pm] [INFO] [SCRAPE post 18/57 | view 18] Processing: https://www.instagram.com/p/DffM3ZVsvyb/
+[04/12/2026, 02:02:53 pm] [INFO] [SCRAPE 18] DOWNLOAD START — video DffM3ZVsvyb
+[04/12/2026, 02:02:53 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DffM3ZVsvyb.webm
+[04/12/2026, 02:02:53 pm] [SUCCESS] [SCRAPE 18] DOWNLOAD SUCCESS — video DffM3ZVsvyb
+[04/12/2026, 02:02:53 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DffM3ZVsvyb/
+[04/12/2026, 02:02:53 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:55 pm] [INFO] [SCRAPE post 19/57 | view 19] Processing: https://www.instagram.com/p/DfbwlAUC-B2/
+[04/12/2026, 02:02:55 pm] [INFO] [SCRAPE 19] DOWNLOAD START — video DfbwlAUC-B2
+[04/12/2026, 02:02:55 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfbwlAUC-B2.webm
+[04/12/2026, 02:02:55 pm] [SUCCESS] [SCRAPE 19] DOWNLOAD SUCCESS — video DfbwlAUC-B2
+[04/12/2026, 02:02:55 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfbwlAUC-B2/
+[04/12/2026, 02:02:55 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:57 pm] [INFO] [SCRAPE post 20/57 | view 20] Processing: https://www.instagram.com/p/DfRg_Y-MZx_/
+[04/12/2026, 02:02:57 pm] [INFO] [SCRAPE 20] DOWNLOAD START — video DfRg_Y-MZx_
+[04/12/2026, 02:02:57 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfRg_Y-MZx_.webm
+[04/12/2026, 02:02:57 pm] [SUCCESS] [SCRAPE 20] DOWNLOAD SUCCESS — video DfRg_Y-MZx_
+[04/12/2026, 02:02:57 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfRg_Y-MZx_/
+[04/12/2026, 02:02:58 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:02:59 pm] [INFO] [SCRAPE post 21/57 | view 21] Processing: https://www.instagram.com/p/DfB0tCGixa0/
+[04/12/2026, 02:02:59 pm] [INFO] [SCRAPE 21] DOWNLOAD START — video DfB0tCGixa0
+[04/12/2026, 02:02:59 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfB0tCGixa0.webm
+[04/12/2026, 02:02:59 pm] [SUCCESS] [SCRAPE 21] DOWNLOAD SUCCESS — video DfB0tCGixa0
+[04/12/2026, 02:03:00 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DfB0tCGixa0/
+[04/12/2026, 02:03:00 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:01 pm] [INFO] [SCRAPE post 22/57 | view 22] Processing: https://www.instagram.com/p/De4rInDM8LS/
+[04/12/2026, 02:03:01 pm] [INFO] [SCRAPE 22] DOWNLOAD START — video De4rInDM8LS
+[04/12/2026, 02:03:02 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De4rInDM8LS.webm
+[04/12/2026, 02:03:02 pm] [SUCCESS] [SCRAPE 22] DOWNLOAD SUCCESS — video De4rInDM8LS
+[04/12/2026, 02:03:02 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/De4rInDM8LS/
+[04/12/2026, 02:03:02 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:04 pm] [INFO] [SCRAPE post 23/57 | view 23] Processing: https://www.instagram.com/p/De1m0EnCHIG/
+[04/12/2026, 02:03:04 pm] [INFO] [SCRAPE 23] DOWNLOAD START — video De1m0EnCHIG
+[04/12/2026, 02:03:04 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De1m0EnCHIG.webm
+[04/12/2026, 02:03:04 pm] [SUCCESS] [SCRAPE 23] DOWNLOAD SUCCESS — video De1m0EnCHIG
+[04/12/2026, 02:03:04 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/De1m0EnCHIG/
+[04/12/2026, 02:03:04 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:06 pm] [INFO] [SCRAPE post 24/57 | view 24] Processing: https://www.instagram.com/p/Dex5ukiIVdB/
+[04/12/2026, 02:03:06 pm] [INFO] [SCRAPE 24] DOWNLOAD START — video Dex5ukiIVdB
+[04/12/2026, 02:03:06 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dex5ukiIVdB.webm
+[04/12/2026, 02:03:06 pm] [SUCCESS] [SCRAPE 24] DOWNLOAD SUCCESS — video Dex5ukiIVdB
+[04/12/2026, 02:03:06 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dex5ukiIVdB/
+[04/12/2026, 02:03:06 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:08 pm] [INFO] [SCRAPE post 25/57 | view 25] Processing: https://www.instagram.com/p/Dethi3xMEsi/
+[04/12/2026, 02:03:08 pm] [INFO] [SCRAPE 25] DOWNLOAD START — video Dethi3xMEsi
+[04/12/2026, 02:03:08 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dethi3xMEsi.webm
+[04/12/2026, 02:03:08 pm] [SUCCESS] [SCRAPE 25] DOWNLOAD SUCCESS — video Dethi3xMEsi
+[04/12/2026, 02:03:08 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dethi3xMEsi/
+[04/12/2026, 02:03:08 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:09 pm] [INFO] [SCRAPE post 26/57 | view 26] Processing: https://www.instagram.com/p/DetRN5Ist51/
+[04/12/2026, 02:03:09 pm] [INFO] [SCRAPE 26] DOWNLOAD START — video DetRN5Ist51
+[04/12/2026, 02:03:09 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DetRN5Ist51.webm
+[04/12/2026, 02:03:09 pm] [SUCCESS] [SCRAPE 26] DOWNLOAD SUCCESS — video DetRN5Ist51
+[04/12/2026, 02:03:09 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DetRN5Ist51/
+[04/12/2026, 02:03:10 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:12 pm] [INFO] [SCRAPE post 27/57 | view 27] Processing: https://www.instagram.com/p/DeoLn1OCteU/
+[04/12/2026, 02:03:12 pm] [INFO] [SCRAPE 27] DOWNLOAD START — video DeoLn1OCteU
+[04/12/2026, 02:03:12 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeoLn1OCteU.webm
+[04/12/2026, 02:03:12 pm] [SUCCESS] [SCRAPE 27] DOWNLOAD SUCCESS — video DeoLn1OCteU
+[04/12/2026, 02:03:12 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DeoLn1OCteU/
+[04/12/2026, 02:03:12 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:14 pm] [INFO] [SCRAPE post 28/57 | view 28] Processing: https://www.instagram.com/p/DegmsBpsMIs/
+[04/12/2026, 02:03:14 pm] [INFO] [SCRAPE 28] DOWNLOAD START — video DegmsBpsMIs
+[04/12/2026, 02:03:14 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DegmsBpsMIs.webm
+[04/12/2026, 02:03:14 pm] [SUCCESS] [SCRAPE 28] DOWNLOAD SUCCESS — video DegmsBpsMIs
+[04/12/2026, 02:03:14 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DegmsBpsMIs/
+[04/12/2026, 02:03:15 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:16 pm] [INFO] [SCRAPE post 29/57 | view 29] Processing: https://www.instagram.com/p/DeOHit-Mj9t/
+[04/12/2026, 02:03:16 pm] [INFO] [SCRAPE 29] DOWNLOAD START — video DeOHit-Mj9t
+[04/12/2026, 02:03:16 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeOHit-Mj9t.webm
+[04/12/2026, 02:03:16 pm] [SUCCESS] [SCRAPE 29] DOWNLOAD SUCCESS — video DeOHit-Mj9t
+[04/12/2026, 02:03:16 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DeOHit-Mj9t/
+[04/12/2026, 02:03:16 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:18 pm] [INFO] [SCRAPE post 30/57 | view 30] Processing: https://www.instagram.com/p/DeLcEYtsTdQ/
+[04/12/2026, 02:03:18 pm] [INFO] [SCRAPE 30] DOWNLOAD START — video DeLcEYtsTdQ
+[04/12/2026, 02:03:18 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeLcEYtsTdQ.webm
+[04/12/2026, 02:03:18 pm] [SUCCESS] [SCRAPE 30] DOWNLOAD SUCCESS — video DeLcEYtsTdQ
+[04/12/2026, 02:03:18 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DeLcEYtsTdQ/
+[04/12/2026, 02:03:18 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:20 pm] [INFO] [SCRAPE post 31/57 | view 31] Processing: https://www.instagram.com/p/DeJINXzsw8Y/
+[04/12/2026, 02:03:20 pm] [INFO] [SCRAPE 31] DOWNLOAD START — video DeJINXzsw8Y
+[04/12/2026, 02:03:20 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeJINXzsw8Y.webm
+[04/12/2026, 02:03:20 pm] [SUCCESS] [SCRAPE 31] DOWNLOAD SUCCESS — video DeJINXzsw8Y
+[04/12/2026, 02:03:20 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DeJINXzsw8Y/
+[04/12/2026, 02:03:20 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:21 pm] [INFO] [SCRAPE post 32/57 | view 32] Processing: https://www.instagram.com/p/Dd9L1Z7Mk2e/
+[04/12/2026, 02:03:21 pm] [INFO] [SCRAPE 32] DOWNLOAD START — video Dd9L1Z7Mk2e
+[04/12/2026, 02:03:21 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd9L1Z7Mk2e.webm
+[04/12/2026, 02:03:21 pm] [SUCCESS] [SCRAPE 32] DOWNLOAD SUCCESS — video Dd9L1Z7Mk2e
+[04/12/2026, 02:03:21 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dd9L1Z7Mk2e/
+[04/12/2026, 02:03:22 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:23 pm] [INFO] [SCRAPE post 33/57 | view 33] Processing: https://www.instagram.com/p/Dd5lqZGMZ70/
+[04/12/2026, 02:03:23 pm] [INFO] [SCRAPE 33] DOWNLOAD START — video Dd5lqZGMZ70
+[04/12/2026, 02:03:23 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd5lqZGMZ70.webm
+[04/12/2026, 02:03:23 pm] [SUCCESS] [SCRAPE 33] DOWNLOAD SUCCESS — video Dd5lqZGMZ70
+[04/12/2026, 02:03:23 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dd5lqZGMZ70/
+[04/12/2026, 02:03:24 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:25 pm] [INFO] [SCRAPE post 34/57 | view 34] Processing: https://www.instagram.com/p/Dd0dM6nM0Z-/
+[04/12/2026, 02:03:25 pm] [INFO] [SCRAPE 34] DOWNLOAD START — video Dd0dM6nM0Z-
+[04/12/2026, 02:03:25 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd0dM6nM0Z-.webm
+[04/12/2026, 02:03:25 pm] [SUCCESS] [SCRAPE 34] DOWNLOAD SUCCESS — video Dd0dM6nM0Z-
+[04/12/2026, 02:03:25 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dd0dM6nM0Z-/
+[04/12/2026, 02:03:26 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:27 pm] [INFO] [SCRAPE post 35/57 | view 35] Processing: https://www.instagram.com/p/DdtvaaqoKpk/
+[04/12/2026, 02:03:27 pm] [INFO] [SCRAPE 35] DOWNLOAD START — video DdtvaaqoKpk
+[04/12/2026, 02:03:27 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdtvaaqoKpk.webm
+[04/12/2026, 02:03:27 pm] [SUCCESS] [SCRAPE 35] DOWNLOAD SUCCESS — video DdtvaaqoKpk
+[04/12/2026, 02:03:27 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DdtvaaqoKpk/
+[04/12/2026, 02:03:28 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:30 pm] [INFO] [SCRAPE post 36/57 | view 36] Processing: https://www.instagram.com/p/Ddimygos3bE/
+[04/12/2026, 02:03:30 pm] [INFO] [SCRAPE 36] DOWNLOAD START — video Ddimygos3bE
+[04/12/2026, 02:03:30 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddimygos3bE.webm
+[04/12/2026, 02:03:30 pm] [SUCCESS] [SCRAPE 36] DOWNLOAD SUCCESS — video Ddimygos3bE
+[04/12/2026, 02:03:30 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Ddimygos3bE/
+[04/12/2026, 02:03:30 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:32 pm] [INFO] [SCRAPE post 37/57 | view 37] Processing: https://www.instagram.com/p/Ddgh3eiM4Vx/
+[04/12/2026, 02:03:32 pm] [INFO] [SCRAPE 37] DOWNLOAD START — video Ddgh3eiM4Vx
+[04/12/2026, 02:03:32 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddgh3eiM4Vx.webm
+[04/12/2026, 02:03:32 pm] [SUCCESS] [SCRAPE 37] DOWNLOAD SUCCESS — video Ddgh3eiM4Vx
+[04/12/2026, 02:03:32 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Ddgh3eiM4Vx/
+[04/12/2026, 02:03:32 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:33 pm] [INFO] [SCRAPE post 38/57 | view 38] Processing: https://www.instagram.com/p/DdS46_CqBrt/
+[04/12/2026, 02:03:33 pm] [INFO] [SCRAPE 38] DOWNLOAD START — video DdS46_CqBrt
+[04/12/2026, 02:03:33 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdS46_CqBrt.webm
+[04/12/2026, 02:03:33 pm] [SUCCESS] [SCRAPE 38] DOWNLOAD SUCCESS — video DdS46_CqBrt
+[04/12/2026, 02:03:33 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DdS46_CqBrt/
+[04/12/2026, 02:03:34 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:35 pm] [INFO] [SCRAPE post 39/57 | view 39] Processing: https://www.instagram.com/p/DdD90Wly6J_/
+[04/12/2026, 02:03:35 pm] [INFO] [SCRAPE 39] DOWNLOAD START — video DdD90Wly6J_
+[04/12/2026, 02:03:35 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdD90Wly6J_.webm
+[04/12/2026, 02:03:35 pm] [SUCCESS] [SCRAPE 39] DOWNLOAD SUCCESS — video DdD90Wly6J_
+[04/12/2026, 02:03:35 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DdD90Wly6J_/
+[04/12/2026, 02:03:36 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:38 pm] [INFO] [SCRAPE post 40/57 | view 40] Processing: https://www.instagram.com/p/DdBLOazscGc/
+[04/12/2026, 02:03:38 pm] [INFO] [SCRAPE 40] DOWNLOAD START — video DdBLOazscGc
+[04/12/2026, 02:03:38 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdBLOazscGc.webm
+[04/12/2026, 02:03:38 pm] [SUCCESS] [SCRAPE 40] DOWNLOAD SUCCESS — video DdBLOazscGc
+[04/12/2026, 02:03:38 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DdBLOazscGc/
+[04/12/2026, 02:03:38 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:40 pm] [INFO] [SCRAPE post 41/57 | view 41] Processing: https://www.instagram.com/p/Dc8kZ5fiLO9/
+[04/12/2026, 02:03:40 pm] [INFO] [SCRAPE 41] DOWNLOAD START — video Dc8kZ5fiLO9
+[04/12/2026, 02:03:40 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dc8kZ5fiLO9.webm
+[04/12/2026, 02:03:40 pm] [SUCCESS] [SCRAPE 41] DOWNLOAD SUCCESS — video Dc8kZ5fiLO9
+[04/12/2026, 02:03:40 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Dc8kZ5fiLO9/
+[04/12/2026, 02:03:40 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:42 pm] [INFO] [SCRAPE post 42/57 | view 42] Processing: https://www.instagram.com/p/DcqUzLaiLdD/
+[04/12/2026, 02:03:42 pm] [INFO] [SCRAPE 42] DOWNLOAD START — video DcqUzLaiLdD
+[04/12/2026, 02:03:42 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcqUzLaiLdD.webm
+[04/12/2026, 02:03:42 pm] [SUCCESS] [SCRAPE 42] DOWNLOAD SUCCESS — video DcqUzLaiLdD
+[04/12/2026, 02:03:42 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcqUzLaiLdD/
+[04/12/2026, 02:03:42 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:44 pm] [INFO] [SCRAPE post 43/57 | view 43] Processing: https://www.instagram.com/p/DclCYTIMWdv/
+[04/12/2026, 02:03:44 pm] [INFO] [SCRAPE 43] DOWNLOAD START — video DclCYTIMWdv
+[04/12/2026, 02:03:44 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DclCYTIMWdv.webm
+[04/12/2026, 02:03:44 pm] [SUCCESS] [SCRAPE 43] DOWNLOAD SUCCESS — video DclCYTIMWdv
+[04/12/2026, 02:03:44 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DclCYTIMWdv/
+[04/12/2026, 02:03:44 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:46 pm] [INFO] [SCRAPE post 44/57 | view 44] Processing: https://www.instagram.com/p/DcjBiXUCnjO/
+[04/12/2026, 02:03:46 pm] [INFO] [SCRAPE 44] DOWNLOAD START — video DcjBiXUCnjO
+[04/12/2026, 02:03:46 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcjBiXUCnjO.webm
+[04/12/2026, 02:03:46 pm] [SUCCESS] [SCRAPE 44] DOWNLOAD SUCCESS — video DcjBiXUCnjO
+[04/12/2026, 02:03:46 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcjBiXUCnjO/
+[04/12/2026, 02:03:46 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:48 pm] [INFO] [SCRAPE post 45/57 | view 45] Processing: https://www.instagram.com/p/DcaPKomiV5R/
+[04/12/2026, 02:03:48 pm] [INFO] [SCRAPE 45] DOWNLOAD START — video DcaPKomiV5R
+[04/12/2026, 02:03:48 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcaPKomiV5R.webm
+[04/12/2026, 02:03:48 pm] [SUCCESS] [SCRAPE 45] DOWNLOAD SUCCESS — video DcaPKomiV5R
+[04/12/2026, 02:03:48 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcaPKomiV5R/
+[04/12/2026, 02:03:49 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:50 pm] [INFO] [SCRAPE post 46/57 | view 46] Processing: https://www.instagram.com/p/DcXiMBRiPuE/
+[04/12/2026, 02:03:50 pm] [INFO] [SCRAPE 46] DOWNLOAD START — video DcXiMBRiPuE
+[04/12/2026, 02:03:50 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcXiMBRiPuE.webm
+[04/12/2026, 02:03:50 pm] [SUCCESS] [SCRAPE 46] DOWNLOAD SUCCESS — video DcXiMBRiPuE
+[04/12/2026, 02:03:50 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcXiMBRiPuE/
+[04/12/2026, 02:03:51 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:52 pm] [INFO] [SCRAPE post 47/57 | view 47] Processing: https://www.instagram.com/p/DcThW2oCxA1/
+[04/12/2026, 02:03:52 pm] [INFO] [SCRAPE 47] DOWNLOAD START — video DcThW2oCxA1
+[04/12/2026, 02:03:52 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcThW2oCxA1.webm
+[04/12/2026, 02:03:52 pm] [SUCCESS] [SCRAPE 47] DOWNLOAD SUCCESS — video DcThW2oCxA1
+[04/12/2026, 02:03:52 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcThW2oCxA1/
+[04/12/2026, 02:03:53 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:54 pm] [INFO] [SCRAPE post 48/57 | view 48] Processing: https://www.instagram.com/p/DcDfbHvCPvM/
+[04/12/2026, 02:03:54 pm] [INFO] [SCRAPE 48] DOWNLOAD START — video DcDfbHvCPvM
+[04/12/2026, 02:03:54 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcDfbHvCPvM.webm
+[04/12/2026, 02:03:54 pm] [SUCCESS] [SCRAPE 48] DOWNLOAD SUCCESS — video DcDfbHvCPvM
+[04/12/2026, 02:03:54 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DcDfbHvCPvM/
+[04/12/2026, 02:03:55 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:57 pm] [INFO] [SCRAPE post 49/57 | view 49] Processing: https://www.instagram.com/p/Db3tzGryML5/
+[04/12/2026, 02:03:57 pm] [INFO] [SCRAPE 49] DOWNLOAD START — video Db3tzGryML5
+[04/12/2026, 02:03:57 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Db3tzGryML5.webm
+[04/12/2026, 02:03:57 pm] [SUCCESS] [SCRAPE 49] DOWNLOAD SUCCESS — video Db3tzGryML5
+[04/12/2026, 02:03:57 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Db3tzGryML5/
+[04/12/2026, 02:03:57 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:03:59 pm] [INFO] [SCRAPE post 50/57 | view 50] Processing: https://www.instagram.com/p/DbziogwiYO6/
+[04/12/2026, 02:03:59 pm] [INFO] [SCRAPE 50] DOWNLOAD START — video DbziogwiYO6
+[04/12/2026, 02:03:59 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DbziogwiYO6.webm
+[04/12/2026, 02:03:59 pm] [SUCCESS] [SCRAPE 50] DOWNLOAD SUCCESS — video DbziogwiYO6
+[04/12/2026, 02:03:59 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DbziogwiYO6/
+[04/12/2026, 02:03:59 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:00 pm] [INFO] [SCRAPE post 51/57 | view 51] Processing: https://www.instagram.com/p/Da4-UNLCRfa/
+[04/12/2026, 02:04:00 pm] [INFO] [SCRAPE 51] DOWNLOAD START — video Da4-UNLCRfa
+[04/12/2026, 02:04:00 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:04:00 pm] [SUCCESS] [SCRAPE 51] DOWNLOAD SUCCESS — video Da4-UNLCRfa
+[04/12/2026, 02:04:00 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Da4-UNLCRfa/
+[04/12/2026, 02:04:01 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:02 pm] [INFO] [SCRAPE post 52/57 | view 52] Processing: https://www.instagram.com/p/Da2vMNBiyTm/
+[04/12/2026, 02:04:02 pm] [INFO] [SCRAPE 52] DOWNLOAD START — video Da2vMNBiyTm
+[04/12/2026, 02:04:02 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:04:02 pm] [SUCCESS] [SCRAPE 52] DOWNLOAD SUCCESS — video Da2vMNBiyTm
+[04/12/2026, 02:04:02 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/Da2vMNBiyTm/
+[04/12/2026, 02:04:03 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:04 pm] [INFO] [SCRAPE post 53/57 | view 53] Processing: https://www.instagram.com/p/DaaljdBC8IM/
+[04/12/2026, 02:04:04 pm] [INFO] [SCRAPE 53] DOWNLOAD START — video DaaljdBC8IM
+[04/12/2026, 02:04:04 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:04:04 pm] [SUCCESS] [SCRAPE 53] DOWNLOAD SUCCESS — video DaaljdBC8IM
+[04/12/2026, 02:04:04 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DaaljdBC8IM/
+[04/12/2026, 02:04:04 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:06 pm] [INFO] [SCRAPE post 54/57 | view 54] Processing: https://www.instagram.com/p/DaN2PJwDI-X/?img_index=1
+[04/12/2026, 02:04:06 pm] [INFO] [SCRAPE 54] DOWNLOAD START — image DaN2PJwDI-X (slide 1)
+[04/12/2026, 02:04:06 pm] [INFO] Already exists, skipping: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:04:06 pm] [SUCCESS] [SCRAPE 54] DOWNLOAD SUCCESS — image DaN2PJwDI-X (slide 1)
+[04/12/2026, 02:04:06 pm] [INFO] [SCRAPE 54] DOWNLOAD START — image DaN2PJwDI-X (slide 2)
+[04/12/2026, 02:04:06 pm] [INFO] Already exists, skipping: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:04:06 pm] [SUCCESS] [SCRAPE 54] DOWNLOAD SUCCESS — image DaN2PJwDI-X (slide 2)
+[04/12/2026, 02:04:06 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/DaN2PJwDI-X/?img_index=1
+[04/12/2026, 02:04:06 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[04/12/2026, 02:04:07 pm] [INFO] [SCRAPE post 54/57 | view 55] Processing: https://www.instagram.com/p/DaN2PJwDI-X/?img_index=2
+[04/12/2026, 02:04:07 pm] [INFO] [SCRAPE 55] SKIP — already downloaded: image DaN2PJwDI-X (slide 1)
+[04/12/2026, 02:04:07 pm] [INFO] [SCRAPE 55] SKIP — already downloaded: image DaN2PJwDI-X (slide 2)
+[04/12/2026, 02:04:07 pm] [INFO] [SCRAPE 55] DOWNLOAD START — image DaN2PJwDI-X (slide 3)
+[04/12/2026, 02:04:07 pm] [INFO] Already exists, skipping: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:04:07 pm] [SUCCESS] [SCRAPE 55] DOWNLOAD SUCCESS — image DaN2PJwDI-X (slide 3)
+[04/12/2026, 02:04:07 pm] [INFO] [SCRAPE 55] DOWNLOAD START — image DaN2PJwDI-X (slide 4)
+[04/12/2026, 02:04:07 pm] [INFO] Already exists, skipping: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:04:07 pm] [SUCCESS] [SCRAPE 55] DOWNLOAD SUCCESS — image DaN2PJwDI-X (slide 4)
+[04/12/2026, 02:04:07 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/DaN2PJwDI-X/?img_index=2
+[04/12/2026, 02:04:08 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[04/12/2026, 02:04:10 pm] [INFO] [SCRAPE post 54/57 | view 56] Processing: https://www.instagram.com/p/DaN2PJwDI-X/?img_index=3
+[04/12/2026, 02:04:10 pm] [INFO] [SCRAPE 56] SKIP — already downloaded: image DaN2PJwDI-X (slide 1)
+[04/12/2026, 02:04:10 pm] [INFO] [SCRAPE 56] SKIP — already downloaded: image DaN2PJwDI-X (slide 2)
+[04/12/2026, 02:04:10 pm] [INFO] [SCRAPE 56] SKIP — already downloaded: image DaN2PJwDI-X (slide 3)
+[04/12/2026, 02:04:10 pm] [INFO] [SCRAPE 56] SKIP — already downloaded: image DaN2PJwDI-X (slide 4)
+[04/12/2026, 02:04:10 pm] [INFO] Advancing to the next carousel slide for https://www.instagram.com/p/DaN2PJwDI-X/?img_index=3
+[04/12/2026, 02:04:10 pm] [INFO] selectorString: div[role="dialog"] article button[aria-label="Next"]
+[04/12/2026, 02:04:12 pm] [INFO] [SCRAPE post 54/57 | view 57] Processing: https://www.instagram.com/p/DaN2PJwDI-X/?img_index=4
+[04/12/2026, 02:04:12 pm] [INFO] [SCRAPE 57] SKIP — already downloaded: image DaN2PJwDI-X (slide 1)
+[04/12/2026, 02:04:12 pm] [INFO] [SCRAPE 57] SKIP — already downloaded: image DaN2PJwDI-X (slide 2)
+[04/12/2026, 02:04:12 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DaN2PJwDI-X/?img_index=4
+[04/12/2026, 02:04:12 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:14 pm] [INFO] [SCRAPE post 55/57 | view 58] Processing: https://www.instagram.com/p/DaIhmdZiBsI/
+[04/12/2026, 02:04:14 pm] [INFO] [SCRAPE 58] DOWNLOAD START — video DaIhmdZiBsI
+[04/12/2026, 02:04:14 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:04:14 pm] [SUCCESS] [SCRAPE 58] DOWNLOAD SUCCESS — video DaIhmdZiBsI
+[04/12/2026, 02:04:14 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DaIhmdZiBsI/
+[04/12/2026, 02:04:15 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:17 pm] [INFO] [SCRAPE post 56/57 | view 59] Processing: https://www.instagram.com/p/DaFmv35slXG/
+[04/12/2026, 02:04:17 pm] [INFO] [SCRAPE 59] DOWNLOAD START — video DaFmv35slXG
+[04/12/2026, 02:04:17 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:04:17 pm] [SUCCESS] [SCRAPE 59] DOWNLOAD SUCCESS — video DaFmv35slXG
+[04/12/2026, 02:04:17 pm] [INFO] Advancing to the next profile post after https://www.instagram.com/p/DaFmv35slXG/
+[04/12/2026, 02:04:17 pm] [INFO] selectorString: [aria-label="Next"]
+[04/12/2026, 02:04:19 pm] [INFO] [SCRAPE post 57/57 | view 60] Processing: https://www.instagram.com/p/DaDTJlHs0G6/
+[04/12/2026, 02:04:19 pm] [INFO] [SCRAPE 60] DOWNLOAD START — video DaDTJlHs0G6
+[04/12/2026, 02:04:19 pm] [INFO] Video already exists, skipping recording: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:04:19 pm] [SUCCESS] [SCRAPE 60] DOWNLOAD SUCCESS — video DaDTJlHs0G6
+[04/12/2026, 02:04:19 pm] [INFO] PHASE 1/3: SCRAPING — summary
+[04/12/2026, 02:04:19 pm] [INFO] Post views processed: 60 | Media downloads succeeded: 60 | Media/post failures: 0 | Time: 206.7s
+[04/12/2026, 02:04:19 pm] [SUCCESS] PHASE 1/3: SCRAPING — finished for whos._.bear
+[04/12/2026, 02:04:19 pm] [INFO] ============================================================
+[04/12/2026, 02:04:19 pm] [INFO] PHASE 2/3: MEDIA EDITING
+[04/12/2026, 02:04:25 pm] [INFO] ============================================================
+[04/12/2026, 02:04:25 pm] [INFO] PHASE 2/3: MEDIA EDITING — starting sequential batch
+[04/12/2026, 02:04:25 pm] [INFO] Scanning data directory: D:\Jitu\Ideas and projects\instaAuto-v2\data
+[04/12/2026, 02:04:25 pm] [INFO] Media scan complete. Found 78 original media file(s).
+[04/12/2026, 02:04:26 pm] [INFO] [1/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [2/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [3/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [4/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [5/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [6/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[04/12/2026, 02:04:26 pm] [INFO] [7/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[04/12/2026, 02:04:26 pm] [INFO] [8/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [9/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [10/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [11/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [12/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[04/12/2026, 02:04:26 pm] [INFO] [13/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [14/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[04/12/2026, 02:04:26 pm] [INFO] [15/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[04/12/2026, 02:04:26 pm] [INFO] [16/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[04/12/2026, 02:04:26 pm] [INFO] [17/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[04/12/2026, 02:04:26 pm] [INFO] [18/78] SKIP — editing already complete: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[04/12/2026, 02:04:26 pm] [INFO] [19/78] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\edited_low_opac_whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] [19/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:04:26 pm] [INFO] [20/78] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\edited_low_opac_whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] [20/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:04:26 pm] [INFO] [21/78] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\edited_low_opac_whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] [21/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:04:26 pm] [INFO] [22/78] START — image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\edited_low_opac_whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:04:26 pm] [SUCCESS] [22/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:04:26 pm] [INFO] [23/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Da2vMNBiyTm.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [23/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:04:26 pm] [INFO] [24/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Da4-UNLCRfa.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [24/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:04:26 pm] [INFO] [25/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DaaljdBC8IM.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [25/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:04:26 pm] [INFO] [26/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DaDTJlHs0G6.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [26/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:04:26 pm] [INFO] [27/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DaFmv35slXG.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [27/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:04:26 pm] [INFO] [28/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DaIhmdZiBsI.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [28/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:04:26 pm] [INFO] [29/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Db3tzGryML5.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Db3tzGryML5.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Db3tzGryML5.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Db3tzGryML5.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [29/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Db3tzGryML5.webm
+[04/12/2026, 02:04:26 pm] [INFO] [30/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DbziogwiYO6.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DbziogwiYO6.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DbziogwiYO6.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DbziogwiYO6.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [30/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DbziogwiYO6.webm
+[04/12/2026, 02:04:26 pm] [INFO] [31/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dc8kZ5fiLO9.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dc8kZ5fiLO9.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dc8kZ5fiLO9.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dc8kZ5fiLO9.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [31/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dc8kZ5fiLO9.webm
+[04/12/2026, 02:04:26 pm] [INFO] [32/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcaPKomiV5R.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcaPKomiV5R.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcaPKomiV5R.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcaPKomiV5R.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [32/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcaPKomiV5R.webm
+[04/12/2026, 02:04:26 pm] [INFO] [33/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcDfbHvCPvM.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcDfbHvCPvM.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcDfbHvCPvM.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcDfbHvCPvM.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [33/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcDfbHvCPvM.webm
+[04/12/2026, 02:04:26 pm] [INFO] [34/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcjBiXUCnjO.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcjBiXUCnjO.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcjBiXUCnjO.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcjBiXUCnjO.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [34/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcjBiXUCnjO.webm
+[04/12/2026, 02:04:26 pm] [INFO] [35/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DclCYTIMWdv.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DclCYTIMWdv.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DclCYTIMWdv.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DclCYTIMWdv.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [35/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DclCYTIMWdv.webm
+[04/12/2026, 02:04:26 pm] [INFO] [36/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcqUzLaiLdD.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcqUzLaiLdD.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcqUzLaiLdD.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcqUzLaiLdD.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [36/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcqUzLaiLdD.webm
+[04/12/2026, 02:04:26 pm] [INFO] [37/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcThW2oCxA1.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcThW2oCxA1.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcThW2oCxA1.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcThW2oCxA1.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [37/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcThW2oCxA1.webm
+[04/12/2026, 02:04:26 pm] [INFO] [38/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcVSuolMoxP.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcVSuolMoxP.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcVSuolMoxP.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcVSuolMoxP.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [38/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcVSuolMoxP.webm
+[04/12/2026, 02:04:26 pm] [INFO] [39/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcXiMBRiPuE.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DcXiMBRiPuE.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcXiMBRiPuE.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcXiMBRiPuE.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [39/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DcXiMBRiPuE.webm
+[04/12/2026, 02:04:26 pm] [INFO] [40/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd0dM6nM0Z-.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dd0dM6nM0Z-.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd0dM6nM0Z-.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd0dM6nM0Z-.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [40/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd0dM6nM0Z-.webm
+[04/12/2026, 02:04:26 pm] [INFO] [41/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd5lqZGMZ70.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dd5lqZGMZ70.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd5lqZGMZ70.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd5lqZGMZ70.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [41/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd5lqZGMZ70.webm
+[04/12/2026, 02:04:26 pm] [INFO] [42/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd9L1Z7Mk2e.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dd9L1Z7Mk2e.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd9L1Z7Mk2e.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd9L1Z7Mk2e.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [42/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dd9L1Z7Mk2e.webm
+[04/12/2026, 02:04:26 pm] [INFO] [43/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdBLOazscGc.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DdBLOazscGc.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdBLOazscGc.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdBLOazscGc.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [43/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdBLOazscGc.webm
+[04/12/2026, 02:04:26 pm] [INFO] [44/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdD90Wly6J_.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DdD90Wly6J_.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdD90Wly6J_.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdD90Wly6J_.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [44/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdD90Wly6J_.webm
+[04/12/2026, 02:04:26 pm] [INFO] [45/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddgh3eiM4Vx.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Ddgh3eiM4Vx.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddgh3eiM4Vx.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddgh3eiM4Vx.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [45/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddgh3eiM4Vx.webm
+[04/12/2026, 02:04:26 pm] [INFO] [46/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddimygos3bE.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Ddimygos3bE.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddimygos3bE.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddimygos3bE.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [46/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Ddimygos3bE.webm
+[04/12/2026, 02:04:26 pm] [INFO] [47/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdS46_CqBrt.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DdS46_CqBrt.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdS46_CqBrt.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdS46_CqBrt.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [47/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdS46_CqBrt.webm
+[04/12/2026, 02:04:26 pm] [INFO] [48/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdtvaaqoKpk.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DdtvaaqoKpk.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdtvaaqoKpk.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdtvaaqoKpk.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [48/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DdtvaaqoKpk.webm
+[04/12/2026, 02:04:26 pm] [INFO] [49/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De1m0EnCHIG.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-De1m0EnCHIG.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De1m0EnCHIG.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De1m0EnCHIG.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [49/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De1m0EnCHIG.webm
+[04/12/2026, 02:04:26 pm] [INFO] [50/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De4rInDM8LS.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-De4rInDM8LS.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De4rInDM8LS.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De4rInDM8LS.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [50/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-De4rInDM8LS.webm
+[04/12/2026, 02:04:26 pm] [INFO] [51/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DegmsBpsMIs.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DegmsBpsMIs.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DegmsBpsMIs.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DegmsBpsMIs.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [51/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DegmsBpsMIs.webm
+[04/12/2026, 02:04:26 pm] [INFO] [52/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeJINXzsw8Y.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DeJINXzsw8Y.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeJINXzsw8Y.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeJINXzsw8Y.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [52/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeJINXzsw8Y.webm
+[04/12/2026, 02:04:26 pm] [INFO] [53/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeLcEYtsTdQ.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DeLcEYtsTdQ.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeLcEYtsTdQ.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeLcEYtsTdQ.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [53/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeLcEYtsTdQ.webm
+[04/12/2026, 02:04:26 pm] [INFO] [54/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeOHit-Mj9t.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DeOHit-Mj9t.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeOHit-Mj9t.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeOHit-Mj9t.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [54/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeOHit-Mj9t.webm
+[04/12/2026, 02:04:26 pm] [INFO] [55/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeoLn1OCteU.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DeoLn1OCteU.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeoLn1OCteU.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeoLn1OCteU.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [55/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DeoLn1OCteU.webm
+[04/12/2026, 02:04:26 pm] [INFO] [56/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dethi3xMEsi.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dethi3xMEsi.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dethi3xMEsi.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dethi3xMEsi.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [56/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dethi3xMEsi.webm
+[04/12/2026, 02:04:26 pm] [INFO] [57/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DetRN5Ist51.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DetRN5Ist51.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DetRN5Ist51.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DetRN5Ist51.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [57/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DetRN5Ist51.webm
+[04/12/2026, 02:04:26 pm] [INFO] [58/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dex5ukiIVdB.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dex5ukiIVdB.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dex5ukiIVdB.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dex5ukiIVdB.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [58/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dex5ukiIVdB.webm
+[04/12/2026, 02:04:26 pm] [INFO] [59/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df4U5ipCUaU.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Df4U5ipCUaU.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df4U5ipCUaU.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df4U5ipCUaU.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [59/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df4U5ipCUaU.webm
+[04/12/2026, 02:04:26 pm] [INFO] [60/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df9zBBGiAry.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Df9zBBGiAry.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df9zBBGiAry.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df9zBBGiAry.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [60/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Df9zBBGiAry.webm
+[04/12/2026, 02:04:26 pm] [INFO] [61/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfB0tCGixa0.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfB0tCGixa0.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfB0tCGixa0.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfB0tCGixa0.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [61/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfB0tCGixa0.webm
+[04/12/2026, 02:04:26 pm] [INFO] [62/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfbwlAUC-B2.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfbwlAUC-B2.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfbwlAUC-B2.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfbwlAUC-B2.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [62/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfbwlAUC-B2.webm
+[04/12/2026, 02:04:26 pm] [INFO] [63/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DffM3ZVsvyb.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DffM3ZVsvyb.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DffM3ZVsvyb.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DffM3ZVsvyb.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [63/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DffM3ZVsvyb.webm
+[04/12/2026, 02:04:26 pm] [INFO] [64/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfKgnAWiOjr.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfKgnAWiOjr.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfKgnAWiOjr.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfKgnAWiOjr.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [64/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfKgnAWiOjr.webm
+[04/12/2026, 02:04:26 pm] [INFO] [65/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfl2oB3sQOd.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dfl2oB3sQOd.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfl2oB3sQOd.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfl2oB3sQOd.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [65/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfl2oB3sQOd.webm
+[04/12/2026, 02:04:26 pm] [INFO] [66/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfouy5MsEQP.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dfouy5MsEQP.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfouy5MsEQP.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfouy5MsEQP.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [66/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dfouy5MsEQP.webm
+[04/12/2026, 02:04:26 pm] [INFO] [67/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfRg_Y-MZx_.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfRg_Y-MZx_.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfRg_Y-MZx_.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:26 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfRg_Y-MZx_.webm
+[04/12/2026, 02:04:26 pm] [SUCCESS] [67/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfRg_Y-MZx_.webm
+[04/12/2026, 02:04:26 pm] [INFO] [68/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfuYzj3M_PW.webm
+[04/12/2026, 02:04:26 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfuYzj3M_PW.mp4
+[04/12/2026, 02:04:26 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfuYzj3M_PW.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfuYzj3M_PW.webm
+[04/12/2026, 02:04:27 pm] [SUCCESS] [68/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfuYzj3M_PW.webm
+[04/12/2026, 02:04:27 pm] [INFO] [69/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfzWJ_tsT1c.webm
+[04/12/2026, 02:04:27 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DfzWJ_tsT1c.mp4
+[04/12/2026, 02:04:27 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfzWJ_tsT1c.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfzWJ_tsT1c.webm
+[04/12/2026, 02:04:27 pm] [SUCCESS] [69/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DfzWJ_tsT1c.webm
+[04/12/2026, 02:04:27 pm] [INFO] [70/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgAKM4fCbry.webm
+[04/12/2026, 02:04:27 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgAKM4fCbry.mp4
+[04/12/2026, 02:04:27 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgAKM4fCbry.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:27 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgAKM4fCbry.webm
+[04/12/2026, 02:04:27 pm] [SUCCESS] [70/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgAKM4fCbry.webm
+[04/12/2026, 02:04:27 pm] [INFO] [71/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.webm
+[04/12/2026, 02:04:27 pm] [INFO] Editing video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] Edited output verified: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-Dgc2CzuiN3R.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [71/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Dgc2CzuiN3R.webm
+[04/12/2026, 02:04:40 pm] [INFO] [72/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgDFuA8NqyE.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgDFuA8NqyE.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgDFuA8NqyE.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgDFuA8NqyE.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [72/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgDFuA8NqyE.webm
+[04/12/2026, 02:04:40 pm] [INFO] [73/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgH1Z7zixeE.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgH1Z7zixeE.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgH1Z7zixeE.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgH1Z7zixeE.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [73/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgH1Z7zixeE.webm
+[04/12/2026, 02:04:40 pm] [INFO] [74/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgO-4cJCQes.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgO-4cJCQes.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgO-4cJCQes.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgO-4cJCQes.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [74/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgO-4cJCQes.webm
+[04/12/2026, 02:04:40 pm] [INFO] [75/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgSD6QJCfJm.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgSD6QJCfJm.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgSD6QJCfJm.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgSD6QJCfJm.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [75/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgSD6QJCfJm.webm
+[04/12/2026, 02:04:40 pm] [INFO] [76/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgUrsY4i9yb.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgUrsY4i9yb.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgUrsY4i9yb.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgUrsY4i9yb.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [76/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgUrsY4i9yb.webm
+[04/12/2026, 02:04:40 pm] [INFO] [77/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgXehfuCrwF.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgXehfuCrwF.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgXehfuCrwF.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgXehfuCrwF.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [77/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgXehfuCrwF.webm
+[04/12/2026, 02:04:40 pm] [INFO] [78/78] START — video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgZ2efPiFqW.webm
+[04/12/2026, 02:04:40 pm] [INFO] Edited output already exists; skipping edit: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\edited_whos._.bear-DgZ2efPiFqW.mp4
+[04/12/2026, 02:04:40 pm] [SUCCESS] Saved mediaEdited timestamp: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgZ2efPiFqW.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Updated mediaEdited in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:04:40 pm] [SUCCESS] Media editing stage completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgZ2efPiFqW.webm
+[04/12/2026, 02:04:40 pm] [SUCCESS] [78/78] COMPLETE — D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DgZ2efPiFqW.webm
+[04/12/2026, 02:04:40 pm] [INFO] PHASE 2/3: MEDIA EDITING — summary
+[04/12/2026, 02:04:40 pm] [INFO] Discovered: 78 | Already complete: 18 | Succeeded: 60 | Failed: 0 | Time: 14.4s
+[04/12/2026, 02:04:40 pm] [INFO] PHASE 2/3: MEDIA EDITING — finished
+[04/12/2026, 02:04:40 pm] [INFO] ============================================================
+[04/12/2026, 02:04:40 pm] [INFO] PHASE 3/3: CAPTION GENERATION
+[04/12/2026, 02:04:50 pm] [INFO] ============================================================
+[04/12/2026, 02:05:14 pm] [INFO] PHASE 3/3: CAPTION GENERATION — starting sequential batch
+[04/12/2026, 02:05:16 pm] [INFO] Scanning data directory: D:\Jitu\Ideas and projects\instaAuto-v2\data
+[04/12/2026, 02:05:37 pm] [INFO] Caption scan complete. Found 78 original media file(s).
+[04/12/2026, 02:09:13 pm] [INFO] [1/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-1.jpg
+[04/12/2026, 02:09:29 pm] [INFO] [2/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-2.jpg
+[04/12/2026, 02:09:29 pm] [INFO] [3/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CgvgvLPL8G5-3.jpg
+[04/12/2026, 02:09:30 pm] [INFO] [4/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-1.jpg
+[04/12/2026, 02:09:31 pm] [INFO] [5/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CKCQwgLhY63-2.jpg
+[04/12/2026, 02:09:32 pm] [INFO] [6/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-1.webp
+[04/12/2026, 02:09:32 pm] [INFO] [7/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\carousels\jitendra_goswami132-CVVAEbAhGHp-2.webp
+[04/12/2026, 02:09:33 pm] [INFO] [8/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CboYWdMrYit.jpg
+[04/12/2026, 02:09:34 pm] [INFO] [9/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CHskJYnBvpy.jpg
+[04/12/2026, 02:09:34 pm] [INFO] [10/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CV9de-6Fudj.jpg
+[04/12/2026, 02:09:34 pm] [INFO] [11/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CVkrbKTvQwv.jpg
+[04/12/2026, 02:09:35 pm] [INFO] [12/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CwB-tVwREKJ.webp
+[04/12/2026, 02:11:23 pm] [INFO] [13/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CWDXm0fvnlV.jpg
+[04/12/2026, 02:11:28 pm] [INFO] [14/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\images\jitendra_goswami132-CXlj_u4F2QH.jpg
+[04/12/2026, 02:11:29 pm] [INFO] [15/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgBN1EXFDkl.webm
+[04/12/2026, 02:11:29 pm] [INFO] [16/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CgvdfOZlGdo.webm
+[04/12/2026, 02:11:30 pm] [INFO] [17/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CV9guxmlx8l.webm
+[04/12/2026, 02:11:30 pm] [INFO] [18/78] SKIP — caption already generated and synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\Jitendra_goswami132\videos\jitendra_goswami132-CVkqUXhlLpC.webm
+[04/12/2026, 02:11:30 pm] [INFO] [19/78] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:11:30 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:11:30 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:11:32 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903eexae48vb6djyf0jreny.
+[04/12/2026, 02:11:32 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.json
+[04/12/2026, 02:11:32 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:11:32 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:11:32 pm] [SUCCESS] [19/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-1.webp
+[04/12/2026, 02:12:23 pm] [INFO] [20/78] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:12:23 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:12:23 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:12:24 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903g2bdepe83gcczwss9n9d.
+[04/12/2026, 02:12:24 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.json
+[04/12/2026, 02:12:24 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:12:24 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:12:24 pm] [SUCCESS] [20/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-2.webp
+[04/12/2026, 02:12:32 pm] [INFO] [21/78] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:12:32 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:12:32 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:13:22 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903htd0edtacgn40ccwyvpk.
+[04/12/2026, 02:13:22 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.json
+[04/12/2026, 02:13:22 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:13:22 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:13:22 pm] [SUCCESS] [21/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-3.webp
+[04/12/2026, 02:13:32 pm] [INFO] [22/78] START — image caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:13:32 pm] [INFO] Generating caption from original image: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:13:32 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:13:32 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 45.0 seconds (attempt 1 of 2).
+[04/12/2026, 02:14:19 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903khnte2tspnsry82dmttb.
+[04/12/2026, 02:14:19 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.json
+[04/12/2026, 02:14:19 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:14:19 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:14:19 pm] [SUCCESS] [22/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\carousels\whos._.bear-DaN2PJwDI-X-4.webp
+[04/12/2026, 02:14:28 pm] [INFO] [23/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:14:29 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:14:29 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:14:32 pm] [INFO] Video audio transcription completed.
+[04/12/2026, 02:14:48 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 22.9 seconds (attempt 1 of 2).
+[04/12/2026, 02:15:13 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903n7k0e518ymmz7zc5m7e2.
+[04/12/2026, 02:15:13 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.json
+[04/12/2026, 02:15:13 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:15:13 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:15:27 pm] [SUCCESS] [23/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da2vMNBiyTm.webm
+[04/12/2026, 02:15:39 pm] [INFO] [24/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:16:10 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:17:00 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:17:13 pm] [INFO] Video audio transcription completed.
+[04/12/2026, 02:17:45 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903sbtvec48ek1njrmvtfez.
+[04/12/2026, 02:17:55 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.json
+[04/12/2026, 02:17:55 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:17:55 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:17:55 pm] [SUCCESS] [24/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-Da4-UNLCRfa.webm
+[04/12/2026, 02:17:59 pm] [INFO] [25/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:18:04 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:18:04 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:18:06 pm] [INFO] Video audio transcription completed.
+[04/12/2026, 02:18:23 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 7.5 seconds (attempt 1 of 2).
+[04/12/2026, 02:18:56 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903vg4pexnbyxmxfechryfr.
+[04/12/2026, 02:18:56 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.json
+[04/12/2026, 02:18:56 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:18:56 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:18:56 pm] [SUCCESS] [25/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaaljdBC8IM.webm
+[04/12/2026, 02:18:56 pm] [INFO] [26/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:18:56 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:18:56 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:18:58 pm] [INFO] Video audio transcription completed.
+[04/12/2026, 02:19:13 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 28.0 seconds (attempt 1 of 2).
+[04/12/2026, 02:20:17 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903xdmtee7asj7p6db3b7fj.
+[04/12/2026, 02:20:17 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.json
+[04/12/2026, 02:20:17 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:20:17 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:20:17 pm] [SUCCESS] [26/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaDTJlHs0G6.webm
+[04/12/2026, 02:20:17 pm] [INFO] [27/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:20:17 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:20:17 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:20:18 pm] [INFO] Video audio transcription completed.
+[04/12/2026, 02:20:35 pm] [WARNING] Groq vision request hit a Groq per-minute rate limit. Retrying in 8.0 seconds (attempt 1 of 2).
+[04/12/2026, 02:20:49 pm] [SUCCESS] Caption generated successfully. Model: qwen/qwen3.8-27b; request ID: req_01m903zfh1eg49yzj7mqddfrzx.
+[04/12/2026, 02:20:49 pm] [SUCCESS] Saved generated description in media JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.json
+[04/12/2026, 02:20:49 pm] [SUCCESS] Updated generated description in profile JSON: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\whos._.bear.json
+[04/12/2026, 02:20:49 pm] [SUCCESS] Caption processing completed: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:20:49 pm] [SUCCESS] [27/78] COMPLETE — caption saved and profile JSON synchronized: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaFmv35slXG.webm
+[04/12/2026, 02:20:49 pm] [INFO] [28/78] START — video caption: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:20:49 pm] [INFO] Generating caption from original video: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:20:49 pm] [INFO] Generating caption from original media: D:\Jitu\Ideas and projects\instaAuto-v2\data\whos._.bear\videos\whos._.bear-DaIhmdZiBsI.webm
+[04/12/2026, 02:21:03 pm] [INFO] Video audio transcription completed.

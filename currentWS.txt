@@ -1,1 +1,1 @@
-ws://127.0.0.1:9222/devtools/browser/39d69ee6-8be3-47e9-b59b-09882eb5226d
+ws://127.0.0.1:9222/devtools/browser/6d68269b-51fb-4135-80f6-7a891ae99fdf

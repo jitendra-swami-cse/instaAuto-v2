@@ -27,23 +27,18 @@ async function main() {
   await Logger.info("Execution order: scrape all posts -> edit all eligible media -> generate all eligible captions.");
   await Logger.info("Background worker timers are not started by this entry point.");
 
-  const username = process.env.INSTAGRAM_USERNAME || "Jitendra_goswami132";
-  const maxPosts = process.env.INSTAGRAM_MAX_POSTS
-    ? Number.parseInt(process.env.INSTAGRAM_MAX_POSTS, 10)
-    : Number.MAX_SAFE_INTEGER;
+  const username = process.env.INSTAGRAM_USERNAME || "whos._.bear";
+  // const username = process.env.INSTAGRAM_USERNAME || "Jitendra_goswami132";
+  const maxPosts = process.env.INSTAGRAM_MAX_POSTS ? Number.parseInt(process.env.INSTAGRAM_MAX_POSTS, 10) : 100;
 
   const scrapeSummary = await runPhase("PHASE 1/3: SCRAPING", async () => {
     await Logger.info(`Target Instagram profile: ${username}`);
     return InstagramScraper.scrapeProfile(username, { maxPosts });
   });
 
-  const editingSummary = await runPhase("PHASE 2/3: MEDIA EDITING", async () =>
-    MediaEditingBatch.runBatch()
-  );
+  const editingSummary = await runPhase("PHASE 2/3: MEDIA EDITING", async () => MediaEditingBatch.runBatch());
 
-  const captionSummary = await runPhase("PHASE 3/3: CAPTION GENERATION", async () =>
-    CaptionGenerationBatch.runBatch()
-  );
+  const captionSummary = await runPhase("PHASE 3/3: CAPTION GENERATION", async () => CaptionGenerationBatch.runBatch());
 
   const elapsedSeconds = ((Date.now() - applicationStartedAt) / 1000).toFixed(1);
   await Logger.info("============================================================");
@@ -55,8 +50,7 @@ async function main() {
   await Logger.info(`Total execution time: ${elapsedSeconds}s`);
   await Logger.success("All three sequential phases have finished.");
 
-  const hasPhaseError = [scrapeSummary, editingSummary, captionSummary]
-    .some((summary) => summary?.phaseError);
+  const hasPhaseError = [scrapeSummary, editingSummary, captionSummary].some((summary) => summary?.phaseError);
   if (hasPhaseError) process.exitCode = 1;
 }
 

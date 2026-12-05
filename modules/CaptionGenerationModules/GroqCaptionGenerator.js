@@ -25,14 +25,8 @@ class GroqCaptionGenerator {
 
     // Groq requests are serialized with a small default gap to reduce per-minute
     // bursts. Override with GROQ_MIN_REQUEST_INTERVAL_MS in .env if required.
-    this.minimumRequestIntervalMs = this._readPositiveInteger(
-      process.env.GROQ_MIN_REQUEST_INTERVAL_MS,
-      15000
-    );
-    this.maxRateLimitRetries = this._readNonNegativeInteger(
-      process.env.GROQ_RATE_LIMIT_RETRIES,
-      2
-    );
+    this.minimumRequestIntervalMs = this._readPositiveInteger(process.env.GROQ_MIN_REQUEST_INTERVAL_MS, 15000);
+    this.maxRateLimitRetries = this._readNonNegativeInteger(process.env.GROQ_RATE_LIMIT_RETRIES, 2);
     this.nextRequestAt = 0;
     this.rateLimitCooldownUntil = 0;
 
@@ -44,7 +38,11 @@ class GroqCaptionGenerator {
   }
 
   _isTrue(value) {
-    return String(value || "").trim().toLowerCase() === "true";
+    return (
+      String(value || "")
+        .trim()
+        .toLowerCase() === "true"
+    );
   }
 
   _readPositiveInteger(value, fallback) {
@@ -89,10 +87,7 @@ class GroqCaptionGenerator {
     while ((match = unitPattern.exec(text)) !== null) {
       const amount = Number.parseFloat(match[1]);
       const unit = match[2].toLowerCase();
-      const multiplier = unit === "ms" ? 1
-        : unit === "s" ? 1000
-          : unit === "m" ? 60000
-            : 3600000;
+      const multiplier = unit === "ms" ? 1 : unit === "s" ? 1000 : unit === "m" ? 60000 : 3600000;
       totalMs += amount * multiplier;
     }
 
@@ -106,11 +101,7 @@ class GroqCaptionGenerator {
   _getPerMinuteRetryDelay(error) {
     const message = String(error.message || "");
     const responseError = error.responseBody?.error;
-    const errorText = [
-      message,
-      responseError?.code,
-      responseError?.type,
-    ].filter(Boolean).join(" ");
+    const errorText = [message, responseError?.code, responseError?.type].filter(Boolean).join(" ");
 
     // Deliberately do not retry daily limits (RPD/TPD) or unknown 429 errors.
     const isPerMinuteLimit = /\b(ITPM|OTPM|TPM|RPM)\b|tokens? per minute|requests? per minute/i.test(errorText);
@@ -161,8 +152,12 @@ class GroqCaptionGenerator {
 
       child.stdout.setEncoding("utf8");
       child.stderr.setEncoding("utf8");
-      child.stdout.on("data", (chunk) => { stdout += chunk; });
-      child.stderr.on("data", (chunk) => { stderr += chunk; });
+      child.stdout.on("data", (chunk) => {
+        stdout += chunk;
+      });
+      child.stderr.on("data", (chunk) => {
+        stderr += chunk;
+      });
 
       child.on("error", (error) => {
         reject(new Error(`Could not start ${command}. Ensure FFmpeg is installed and available in PATH. ${error.message}`));
@@ -197,29 +192,23 @@ class GroqCaptionGenerator {
         const responseBody = await response.json().catch(() => ({}));
 
         if (!response.ok) {
-          const error = new Error(
-            responseBody.error?.message || `${operationName} failed with HTTP ${response.status}.`
-          );
+          const error = new Error(responseBody.error?.message || `${operationName} failed with HTTP ${response.status}.`);
+          // The point to handle rate limit errors and retry if necessary.
 
           error.status = response.status;
           error.responseBody = responseBody;
           error.rateLimits = this._getRateLimitHeaders(response.headers);
 
-          const retryDelayMs = response.status === 429
-            ? this._getPerMinuteRetryDelay(error)
-            : 0;
+          const retryDelayMs = response.status === 429 ? this._getPerMinuteRetryDelay(error) : 0;
 
           if (retryDelayMs > 0 && attempt < this.maxRateLimitRetries) {
             attempt += 1;
-            this.rateLimitCooldownUntil = Math.max(
-              this.rateLimitCooldownUntil,
-              Date.now() + retryDelayMs
-            );
+            this.rateLimitCooldownUntil = Math.max(this.rateLimitCooldownUntil, Date.now() + retryDelayMs);
 
             await this.logger.warn(
               `${operationName} hit a Groq per-minute rate limit. ` +
-              `Retrying in ${(retryDelayMs / 1000).toFixed(1)} seconds ` +
-              `(attempt ${attempt} of ${this.maxRateLimitRetries}).`
+                `Retrying in ${(retryDelayMs / 1000).toFixed(1)} seconds ` +
+                `(attempt ${attempt} of ${this.maxRateLimitRetries}).`,
             );
             continue;
           }
@@ -316,12 +305,7 @@ Return ONLY valid JSON using exactly this structure:
   }
 
   async _inspectVideo(videoPath) {
-    const { stdout } = await this._runCommand("ffprobe", [
-      "-v", "error",
-      "-show_entries", "format=duration:stream=codec_type",
-      "-of", "json",
-      videoPath,
-    ]);
+    const { stdout } = await this._runCommand("ffprobe", ["-v", "error", "-show_entries", "format=duration:stream=codec_type", "-of", "json", videoPath]);
 
     const videoInfo = JSON.parse(stdout);
     const duration = Number.parseFloat(videoInfo.format?.duration || "0");
@@ -345,12 +329,20 @@ Return ONLY valid JSON using exactly this structure:
       const framePath = path.join(tempDirectory, `frame-${index + 1}.jpg`);
 
       await this._runCommand("ffmpeg", [
-        "-hide_banner", "-loglevel", "error", "-y",
-        "-ss", timestamp.toFixed(3),
-        "-i", videoPath,
-        "-frames:v", "1",
-        "-vf", "scale=1280:1280:force_original_aspect_ratio=decrease",
-        "-q:v", "4",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-y",
+        "-ss",
+        timestamp.toFixed(3),
+        "-i",
+        videoPath,
+        "-frames:v",
+        "1",
+        "-vf",
+        "scale=1280:1280:force_original_aspect_ratio=decrease",
+        "-q:v",
+        "4",
         framePath,
       ]);
 
@@ -367,10 +359,21 @@ Return ONLY valid JSON using exactly this structure:
 
   async _extractAudio(videoPath, audioPath) {
     await this._runCommand("ffmpeg", [
-      "-hide_banner", "-loglevel", "error", "-y",
-      "-i", videoPath,
-      "-vn", "-ac", "1", "-ar", "16000",
-      "-b:a", "64k", "-f", "mp3",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      videoPath,
+      "-vn",
+      "-ac",
+      "1",
+      "-ar",
+      "16000",
+      "-b:a",
+      "64k",
+      "-f",
+      "mp3",
       audioPath,
     ]);
 
@@ -399,7 +402,7 @@ Return ONLY valid JSON using exactly this structure:
         headers: { Authorization: `Bearer ${this.apiKey}` },
         body: formData,
       },
-      "Groq audio transcription"
+      "Groq audio transcription",
     );
 
     return String(body.text || "").trim();
@@ -425,9 +428,7 @@ Return ONLY valid JSON using exactly this structure:
       await this._extractAudio(mediaPath, audioPath);
       transcript = await this._transcribeAudio(audioPath);
 
-      await this.logger.info(
-        transcript ? "Video audio transcription completed." : "No speech was detected in the video."
-      );
+      await this.logger.info(transcript ? "Video audio transcription completed." : "No speech was detected in the video.");
     }
 
     const mediaDescription = [
@@ -443,16 +444,18 @@ Return ONLY valid JSON using exactly this structure:
   }
 
   _buildMessages({ post, referencePosts, captionCount, languagePreference, preparedMedia }) {
-    const content = [{
-      type: "text",
-      text: this._buildPrompt({
-        post,
-        referencePosts,
-        captionCount,
-        languagePreference,
-        mediaDescription: preparedMedia.mediaDescription,
-      }),
-    }];
+    const content = [
+      {
+        type: "text",
+        text: this._buildPrompt({
+          post,
+          referencePosts,
+          captionCount,
+          languagePreference,
+          mediaDescription: preparedMedia.mediaDescription,
+        }),
+      },
+    ];
 
     for (const image of preparedMedia.images) {
       if (image.timestamp !== null) {
@@ -486,7 +489,7 @@ Return ONLY valid JSON using exactly this structure:
           stream: false,
         }),
       },
-      "Groq vision request"
+      "Groq vision request",
     );
 
     const responseText = body.choices?.[0]?.message?.content;
@@ -580,9 +583,7 @@ Return ONLY valid JSON using exactly this structure:
       const response = await this._generateVisionResponse(messages);
       const result = this._validateResult(response, captionCount);
 
-      await this.logger.success(
-        `Caption generated successfully. Model: ${result.model}; request ID: ${result.requestId || "not supplied"}.`
-      );
+      await this.logger.success(`Caption generated successfully. Model: ${result.model}; request ID: ${result.requestId || "not supplied"}.`);
 
       return result;
     } finally {

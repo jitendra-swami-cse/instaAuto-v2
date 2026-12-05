@@ -26,7 +26,7 @@ class InstaScraper {
         const followersCountText = contentMeta.substring(0, contentMeta.indexOf("Followers")).trim();
         const followingCountText = contentMeta.split("Followers,")[1].split("Following")[0].trim();
         const postsCountText = contentMeta.split("Following,")[1].split("Posts")[0].trim();
-        const profilePicUrl = document.querySelectorAll(`a[href="/${username}/"] img`)[0].src;
+        const profilePicUrl = document.querySelectorAll(`[alt*="${username}"][alt*="profile picture"]`)[0]?.src;
 
         const parseCount = (text) => {
           if (!text) return 0;
@@ -72,13 +72,14 @@ class InstaScraper {
 
     try {
       ConfigManager.currentProfile ||= await ConfigManager.getProfile(username);
-      let { maxPosts = Number.MAX_SAFE_INTEGER } = options;
+      let { maxPosts = 100 } = options;
 
       await Logger.info(`PHASE 1/3: SCRAPING — starting profile: ${username}`);
       await Logger.info(`Maximum posts requested: ${Number.isFinite(maxPosts) ? maxPosts : "all available posts"}`);
       await Instagram.navigateToProfile(username);
 
       const currentProfile = await this.scrapeProfileMetadata(username);
+
       if (!currentProfile) throw new Error(`Could not read profile metadata for ${username}.`);
       if (currentProfile.isPrivate) {
         await Logger.warn(`Profile ${username} is private. No posts can be scraped.`);
@@ -136,7 +137,7 @@ class InstaScraper {
               failedMediaDownloads += 1;
               await Logger.error(
                 `[SCRAPE ${processedPostViews}] DOWNLOAD FAILED — URL: ${currentPostUrl} | Media: ${mediaLabel}. Continuing with the next media/post.`,
-                downloadError
+                downloadError,
               );
             }
 
@@ -148,10 +149,7 @@ class InstaScraper {
           }
         } catch (postError) {
           failedMediaDownloads += 1;
-          await Logger.error(
-            `[SCRAPE ${processedPostViews}] POST FAILED — URL: ${currentPostUrl}. Will attempt to navigate to the next post.`,
-            postError
-          );
+          await Logger.error(`[SCRAPE ${processedPostViews}] POST FAILED — URL: ${currentPostUrl}. Will attempt to navigate to the next post.`, postError);
         }
 
         // Prefer advancing through carousel slides first. Once the carousel ends,
@@ -180,7 +178,9 @@ class InstaScraper {
 
       const elapsedSeconds = ((Date.now() - scrapeStartedAt) / 1000).toFixed(1);
       await Logger.info("PHASE 1/3: SCRAPING — summary");
-      await Logger.info(`Post views processed: ${processedPostViews} | Media downloads succeeded: ${successfulMediaDownloads} | Media/post failures: ${failedMediaDownloads} | Time: ${elapsedSeconds}s`);
+      await Logger.info(
+        `Post views processed: ${processedPostViews} | Media downloads succeeded: ${successfulMediaDownloads} | Media/post failures: ${failedMediaDownloads} | Time: ${elapsedSeconds}s`,
+      );
       await Logger.success(`PHASE 1/3: SCRAPING — finished for ${username}`);
       return { success: true, processedPostViews, successfulMediaDownloads, failedMediaDownloads };
     } catch (error) {
@@ -346,7 +346,8 @@ class InstaScraper {
         downloadPath = await this.downloadInstagramPostVideo(postMediaDetails);
       }
 
-      if (!downloadPath) throw new Error(`Media download did not produce an output file for ${postMediaDetails.postLink || postMediaDetails.postCode || "unknown media"}.`);
+      if (!downloadPath)
+        throw new Error(`Media download did not produce an output file for ${postMediaDetails.postLink || postMediaDetails.postCode || "unknown media"}.`);
 
       const postDetails = await this.scrapePostMetaData(postMediaDetails);
       if (!postDetails) throw new Error(`Post metadata extraction failed for ${postMediaDetails.postCode || "unknown post"}.`);
