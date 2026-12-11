@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    {
+      "id": "anythingToIdentify",
+      "mail": "anythingToIdentify@gmail.com",
+      "apiKey": "YOUR_GROQ_API_KEY",
+      "enabled": true
+    },
+    {
+      "id": "anythingToIdentify2",
+      "mail": "whatever@gmail.com",
+      "apiKey": "YOUR_GROQ_API_KEY",
+      "enabled": true
+    }
+  ]
+}

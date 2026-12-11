@@ -19,14 +19,14 @@ class InstaScraper {
       if (username) await Instagram.navigateToProfile(username);
 
       const profileMetaData = await Browser.page.evaluate(() => {
-        const username = document.querySelector("h2").textContent.trim();
+        const username = document.querySelector("h2")?.textContent.trim();
         const contentMeta = document.querySelectorAll('meta[name="description"]')[0]?.content;
         const bio = contentMeta?.split("Instagram:")[1]?.trim();
 
         const followersCountText = contentMeta.substring(0, contentMeta.indexOf("Followers")).trim();
         const followingCountText = contentMeta.split("Followers,")[1].split("Following")[0].trim();
         const postsCountText = contentMeta.split("Following,")[1].split("Posts")[0].trim();
-        const profilePicUrl = document.querySelectorAll(`[alt*="${username}"][alt*="profile picture"]`)[0]?.src;
+        const profilePicUrl = document.querySelectorAll(`a[href="/${username}/"] img`)[0]?.src;
 
         const parseCount = (text) => {
           if (!text) return 0;
@@ -41,6 +41,7 @@ class InstaScraper {
           bio,
           profilePicUrl,
           postsCount: parseCount(postsCountText),
+          postsCountIsApproximate: /[KM]/i.test(postsCountText),
           followersCount: parseCount(followersCountText),
           followingCount: parseCount(followingCountText),
           isPrivate: !![document.body].find((el) => el.textContent?.toLowerCase().includes("profile is private")),
@@ -72,14 +73,14 @@ class InstaScraper {
 
     try {
       ConfigManager.currentProfile ||= await ConfigManager.getProfile(username);
-      let { maxPosts = 100 } = options;
+      const hasExplicitMaxPosts = Number.isFinite(Number(options.maxPosts)) && Number(options.maxPosts) > 0;
+      let { maxPosts = Number.MAX_SAFE_INTEGER } = options;
 
       await Logger.info(`PHASE 1/3: SCRAPING — starting profile: ${username}`);
       await Logger.info(`Maximum posts requested: ${Number.isFinite(maxPosts) ? maxPosts : "all available posts"}`);
       await Instagram.navigateToProfile(username);
 
       const currentProfile = await this.scrapeProfileMetadata(username);
-
       if (!currentProfile) throw new Error(`Could not read profile metadata for ${username}.`);
       if (currentProfile.isPrivate) {
         await Logger.warn(`Profile ${username} is private. No posts can be scraped.`);
@@ -92,6 +93,37 @@ class InstaScraper {
 
       maxPosts = Math.min(Number.isFinite(maxPosts) ? maxPosts : currentProfile.postsCount, currentProfile.postsCount);
       await Logger.info(`Profile reports ${currentProfile.postsCount} post(s); scraping up to ${maxPosts}.`);
+
+      // Avoid opening the first post and traversing Instagram's Next button when
+      // the saved profile JSON already contains the requested number of distinct
+      // post codes. Carousel slides are counted as one Instagram post.
+      const scrapeProgress = await ConfigManager.getScrapeProgress(username, maxPosts);
+      await Logger.info(`Saved scrape progress: ${scrapeProgress.scrapedPostCount}/${scrapeProgress.targetPostCount} distinct posts.`);
+
+      const canTrustProfilePostCount = !currentProfile.postsCountIsApproximate || hasExplicitMaxPosts;
+      if (scrapeProgress.isComplete && canTrustProfilePostCount) {
+        await Logger.success(
+          `SCRAPING SKIPPED — ${username} already has all ${scrapeProgress.targetPostCount} requested posts in its profile JSON. No post navigation was performed.`,
+        );
+        return {
+          success: true,
+          skipped: true,
+          reason: "all-requested-posts-already-scraped",
+          scrapedPostCount: scrapeProgress.scrapedPostCount,
+          targetPostCount: scrapeProgress.targetPostCount,
+          processedPostViews,
+          successfulMediaDownloads,
+          failedMediaDownloads,
+        };
+      }
+
+      if (!canTrustProfilePostCount) {
+        await Logger.warn(
+          "Instagram displayed an abbreviated post count (K/M). The saved count cannot prove that every post is scraped, so the scraper will verify posts instead of skipping the scan.",
+        );
+      } else {
+        await Logger.info(`Scraping ${scrapeProgress.remainingPostCount} additional post(s) based on the saved profile JSON.`);
+      }
 
       capture = await this.startImageResponseCapture();
       await Browser.EnhancedPage.clickNotClickable('a[href*="/p/"], a[href*="/reel/"]');

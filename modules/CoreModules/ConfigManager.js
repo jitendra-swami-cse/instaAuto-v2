@@ -70,65 +70,94 @@ class ConfigManager {
 
   getProfile = async (username) => {
     const profilePath = path.resolve(process.cwd(), "data", username, `${username}.json`);
-    const profileData = await this.loadJson(profilePath);
-    if (!profileData) {
-      console.log(`Profile data for ${username} not found. Ensure the directory structure is created even if the profile data doesn't exist`);
-      await this.createProfileStructure(username); // Ensure the directory structure is created even if the profile data doesn't exist
-    }
-    return { username, posts: [] };
+    const profileData = await this.loadJson(profilePath, { posts: [] });
+    profileData.posts ||= [];
+    return profileData;
+  };
+
+  /**
+   * Count distinct Instagram posts already saved for this profile.
+   * Carousel media rows share a postCode and therefore count as one Instagram post.
+   */
+  getScrapeProgress = async (username, targetPostCount) => {
+    const profile = username ? await this.getProfile(username) : this.currentProfile;
+    const posts = Array.isArray(profile?.posts) ? profile.posts : [];
+    const scrapedPostCodes = new Set(
+      posts
+        .map((post) => String(post?.postCode || "").trim())
+        .filter(Boolean)
+    );
+    const scrapedPostCount = scrapedPostCodes.size;
+    const target = Math.max(0, Number.parseInt(targetPostCount, 10) || 0);
+
+    return {
+      scrapedPostCount,
+      targetPostCount: target,
+      remainingPostCount: Math.max(0, target - scrapedPostCount),
+      isComplete: target > 0 && scrapedPostCount >= target,
+    };
   };
 
   /* ────────────────────────────── Check status of current Profile or Post ────────────────────────────── */
   checkPostStatus = async (postMediaDetailsArr, username) => {
-    let profile;
-    if (username) profile = await this.getProfile(username);
-    else profile = this.currentProfile;
+    const profile = username ? await this.getProfile(username) : this.currentProfile;
+    const savedPosts = Array.isArray(profile?.posts) ? profile.posts : [];
 
-    postMediaDetailsArr = postMediaDetailsArr.map((postToCheckStatus) => {
-      postToCheckStatus.postDataExists = profile.posts.some((post) => {
-        if (!post.imgIndex) return post.postCode === postToCheckStatus.postCode;
-        else return post.postCode === postToCheckStatus.postCode && post.imgIndex === postToCheckStatus.imgIndex;
-      });
+    return postMediaDetailsArr.map((postToCheckStatus) => {
+      const postDataExists = savedPosts.some((post) => (
+        post.postCode === postToCheckStatus.postCode &&
+        String(post.imgIndex ?? "") === String(postToCheckStatus.imgIndex ?? "")
+      ));
 
-      if (!postToCheckStatus.postDataExists) return { ...postToCheckStatus, postNeedUpdate: true };
-      else {
-        // -=-=-=- postStatus.postExists = true means post exists then perform other validation checks like -
-        //  lastScapedAt-currentDateTime > maxTimeLimitToRescrape...etc
-
-        if (postToCheckStatus.imgIndex)
-          // console.log(`Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in ${this.currentProfile.username}.json.`);
-          console.log(
-            `Carousel Post ${postToCheckStatus.postCode} imgIndex - ${postToCheckStatus.imgIndex} exists in data-> ${this.currentProfile.username}.json.`,
-          );
-        else console.log(`Post ${postToCheckStatus.postCode} exists in data-> ${this.currentProfile.username}.json.`);
-        console.log(`\x1b[38;5;166mNo need to scrape this post again.\x1b[0m`);
-        return { ...postToCheckStatus, postNeedUpdate: false };
+      if (!postDataExists) {
+        return { ...postToCheckStatus, postDataExists: false, postNeedUpdate: true };
       }
+
+      const label = postToCheckStatus.imgIndex
+        ? `Carousel post ${postToCheckStatus.postCode}, slide ${postToCheckStatus.imgIndex}`
+        : `Post ${postToCheckStatus.postCode}`;
+      console.log(`[ConfigManager] ${label} already exists; skipping download.`);
+      return { ...postToCheckStatus, postDataExists: true, postNeedUpdate: false };
     });
-    return postMediaDetailsArr;
   };
 
   updatePostStatus = async (postToUpdate) => {
-    let foundPost;
     try {
-      if (postToUpdate.postDataExists) {
-        if (postToUpdate.isCarouselPost) {
-          foundPost = profile.posts.find((post) => post.postCode === postToCheckStatus.postCode && post.imgIndex === postToCheckStatus.imgIndex);
-        } else {
-          foundPost = profile.posts.find((post) => post.postCode === postToCheckStatus.postCode);
-          foundPost = { ...foundPost, ...postToUpdate, postLastScrapedAt: Utils.getDateTime() };
-        }
-      } else this.currentProfile.posts.push({ ...postToUpdate, postLastScrapedAt: Utils.getDateTime() });
+      if (!postToUpdate || !postToUpdate.postCode) {
+        throw new Error("Cannot update profile scrape status: postCode is missing.");
+      }
+
+      this.currentProfile ||= { posts: [] };
+      if (!Array.isArray(this.currentProfile.posts)) this.currentProfile.posts = [];
+
+      const targetImgIndex = String(postToUpdate.imgIndex ?? "");
+      const existingIndex = this.currentProfile.posts.findIndex((post) => (
+        post.postCode === postToUpdate.postCode &&
+        String(post.imgIndex ?? "") === targetImgIndex
+      ));
+
+      const updatedPost = {
+        ...(existingIndex >= 0 ? this.currentProfile.posts[existingIndex] : {}),
+        ...postToUpdate,
+        postLastScrapedAt: Utils.getDateTime(),
+      };
+
+      if (existingIndex >= 0) this.currentProfile.posts[existingIndex] = updatedPost;
+      else this.currentProfile.posts.push(updatedPost);
+
       return true;
     } catch (error) {
-      console.log(error);
+      console.error("[ConfigManager] Failed to update post status:", error);
       return false;
     }
   };
+
   /* ────────────────────────────── Write data of current Profile or Post ────────────────────────────── */
   writeCurrenProfileStatus = async (username) => {
-    username ||= this.currentProfile.username;
-    const filePath = path.resolve(process.cwd(), "data", username, `${username}.json`);
+    username ||= this.currentProfile?.username;
+    if (!username) throw new Error("Cannot save profile status: username is missing.");
+    const profilePath = this.currentProfile?.profilePath || path.resolve(process.cwd(), "data", username);
+    const filePath = path.join(profilePath, `${username}.json`);
     this.writeJson(filePath, this.currentProfile || {});
   };
   //   getAccounts() {

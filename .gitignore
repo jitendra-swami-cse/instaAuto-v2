@@ -9,3 +9,7 @@ currentWS.txt
 
 
 .env
+Temp/
+*zip
+/config/groqAccounts.json
+

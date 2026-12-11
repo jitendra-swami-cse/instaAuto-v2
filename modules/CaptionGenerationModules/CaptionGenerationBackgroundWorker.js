@@ -10,7 +10,7 @@ const VIDEO_EXTENSIONS = new Set([".mp4", ".m4v", ".mov", ".webm", ".mkv", ".avi
 class CaptionGenerationBackgroundWorker {
   constructor(options = {}) {
     this.projectRoot = path.resolve(process.cwd());
-    this.dataDirectory = options.dataDirectory || path.join(this.projectRoot, "data");
+    this.dataDirectory = path.join(this.projectRoot, "data");
     this.captionGenerator = options.captionGenerator || GroqCaptionGenerator;
     this.logger = options.logger || Logger;
 
@@ -157,15 +157,20 @@ class CaptionGenerationBackgroundWorker {
   _getReferencePosts(profileData, currentMetadata) {
     if (!Array.isArray(profileData?.posts)) return [];
 
+    // Reference posts are used only to infer the creator's writing style.
+    // Do not send engagement counts, comments, URLs, or full metadata.
     return profileData.posts
       .filter((post) => post.postCode !== currentMetadata.postCode)
-      .slice(0, 10)
+      .slice(0, 12)
       .map((post) => ({
-        postDescription: post.originalPostDescription || post.postDescription || "",
-        postCategory: post.postCategory || "",
-        numberOfLikes: post.numberOfLikes ?? null,
-        comments: Array.isArray(post.comments) ? post.comments.slice(0, 5) : [],
-      }));
+        originalCaption: String(post.originalPostDescription || post.postDescription || "")
+          .trim()
+          .slice(0, 500),
+        category: String(post.postCategory || "")
+          .trim()
+          .slice(0, 60),
+      }))
+      .filter((post) => post.originalCaption || post.category);
   }
 
   async _isReadyForCaption(mediaPath) {
